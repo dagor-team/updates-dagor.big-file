@@ -7591,11 +7591,11 @@ CONTROLBAR:ToolTipSpecialAbilityGildorGesang
 END
 
 CONTROLBAR:SpecialAbilityMurinKriegsschrei
-"War &Cry"
+"&Molloch"
 END
 
 CONTROLBAR:ToolTipSpecialAbilityMurinKriegsschrei
-"Requires: Level 10 \n Murin lets out a battle cry and fights more fiercly than ever, countering each enemy attack with an even more powerful counter that hits all close enemies. \n Left click to activate"
+"Requires: Level 10 \n Murin lets out a battle cry and fights more fiercly than ever, countering each enemy attack with an even more powerful counter that hits all close enemies and replenishes his health. \n Left click to activate"
 END
 
 CONTROLBAR:MurinEredMithrin
