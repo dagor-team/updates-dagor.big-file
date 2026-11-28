@@ -1053,8 +1053,8 @@ CONTROLBAR:SpellBookBlindingLight
 END
 
 CONTROLBAR:ToolTipSpellBookBlindingLight
-Calls a birght beam of the light of sun and stars to the battlefield. Blinds archers in the area and weakens enemy speed and damage \n Left click icon then left click on target area
-ENDEND
+"Calls a birght beam of the light of sun and stars to the battlefield. Blinds archers in the area and weakens enemy speed and damage \n Left click icon then left click on target area"
+END
 
 OBJECT:Vingilot
 "Vingilot"
@@ -12418,11 +12418,11 @@ CONTROLBAR:SpecialPowerElrondsRat
 END
 
 CONTROLBAR:TooltipSpecialPowerElrondsRatSPellbook
-"Elrond will convene a council to convince \n the humans, elves, dwarves and wizards to attend \n Randomly calls upon the aid of humans, dwarves, elves or gandalf for a short time \n Left click on the icon and then click the desired destination area"
+"Elrond will convene a council to convince \n the humans, elves, dwarves and wizards to attend \n Summons a building where the council will convene. The longer the building stays on the map, the more council members will join \n Left click on the icon and then click the desired destination area"
 END
 
 CONTROLBAR:TooltipSpecialPowerElrondsRat
-"Elrond convenes a council to convince \n attend the humans, elves, dwarves and wizards to rally to his aid \n Random variations \n Variant 1: Legolas and 2 battalions of Mirkwood archers are called briefly \n Variant 2: Gimli and Gloin are called briefly \n Variant 3: Boromir and 3 Gondor Battalions are called briefly \n Variant 4: Gandalf the Grey is called briefly \n Left click on the icon and then click passable area"
+"Elrond will convene a council to convince \n the humans, elves, dwarves and wizards to attend \n Summons a building where the council will convene. The longer the building stays on the map, the more council members will join \n Left click on the icon and then click the desired destination area"
 END
 
 OBJECT:Scherge
@@ -17309,7 +17309,7 @@ CONTROLBAR:SpecialAbilityUnterwandern
 END
 
 CONTROLBAR:ToolTipSpecialAbilityUnterwandern
-"Requires: Level 10 \n Years of intrigue allow Grima Wormtongue to sabotage the enemy \n Buildings in the immediate vicinity of the selected fortress take 50% more damage \n Additionally, all affected building actions are temporarly disabled \n Only applicable to fortresses \n Left-click on an enemy stronghold"
+"Requires: Level 7 \n Years of intrigue allow Grima Wormtongue to sabotage the enemy \n Buildings in the immediate vicinity of the selected fortress take 10% more damage \n Additionally, all affected building actions are temporarly disabled \n Only applicable to fortresses \n Left-click on an enemy stronghold"
 END
 
 CONTROLBAR:SpecialPowerSchutztmich
@@ -17317,7 +17317,7 @@ CONTROLBAR:SpecialPowerSchutztmich
 END
 
 CONTROLBAR:ToolTipSpecialPowerSchutztmich
-"Denethor calls his bodyguards persohnlichen \ protect him \n Briefly Denethor is surrounded by his men and protect \n For the period from 10 seconds to heal Denethor, but can cause no harm \n Left click to activate"
+"Denethor calls his bodyguards to protect him \n Briefly Denethor is surrounded by his men and protected \n For the period from 10 seconds to heal Denethor, but can cause no harm \n Left click to activate"
 END
 
 CONTROLBAR:SpecialAbilityFlammeAnors
@@ -17377,7 +17377,7 @@ CONTROLBAR:ToolTipWizardBlastVerfuhrte
 END
 
 CONTROLBAR:ToolTipCorrodeAllegianceMod
-"Requires: Level 7 \n Bring the selected enemy hero temporarily under control \n Left click on the icon and then click on the target"
+"Requires: Level 10 \n Bring the selected enemy hero temporarily under control \n Left click on the icon and then click on the target"
 END
 
 OBJECT:GoblinBillTomBertHorde
@@ -25599,7 +25599,7 @@ CONTROLBAR:BilboMithrilhemd
 END
 
 CONTROLBAR:ToolTipBilboMithrilhemd
-"Requires: Level 6 \n For his help to reclaim Erebor, Thorin gifted Bilbo a mail made of Mithril, one of the most valuable and resistant materials in Arda.  \n Durable double Armor \n  \n  Passive ability"
+"Requires: Level 5 \n For his help to reclaim Erebor, Thorin gifted Bilbo a mail made of Mithril, one of the most valuable and resistant materials in Arda.  \n Durable double Armor \n  \n  Passive ability"
 END
 
 CONTROLBAR:BilboDisguise
@@ -58435,6 +58435,14 @@ OBJECT:ElrondGartenDescription
 "Support Structure \n Trains Scholars and Elven Lords"
 END
 
+OBJECT:ElrondGarten2
+"Elronds Council"
+END
+
+OBJECT:ElrondGartenDescription2
+"Council of Elrond, Summons Heroes"
+END
+
 CONTROLBAR:ConstructElrondshaus
 "Build Gar&den"
 END
@@ -68419,7 +68427,7 @@ END
 // ANGMAR UPGRADES
 
 CONTROLBAR:ThrallMasterUpgradeOrcWarriors
-"Gundabad Orc Grunts (&Q)"
+"Gundabad Orc Grunts (&O)"
 END
 
 CONTROLBAR:TooltipThrallMasterUpgradeOrcWarriors
@@ -68443,7 +68451,7 @@ UPGRADE:AngmarThrallMasterRhudaurSpearmen
 END
 
 CONTROLBAR:ThrallMasterUpgradeRhudaurSlingers
-"Rhudaur Axe Throwers (&E)"
+"Rhudaur Axe Throwers (&A)"
 END
 
 CONTROLBAR:TooltipThrallMasterUpgradeRhudaurSlingers
@@ -112092,9 +112100,14 @@ CONTROLBAR:TooltipSpecialAbilityMahudRaserei
 "Mahud tribal warriors go into a blind rage \n for 30 seconds they leave their usual formation and move 25% faster \n additionally, during this time they deal area damage and knock down enemy units"
 END
 
+CONTROLBAR:CouncilSummon
+"Summon the Council"
+END
+
 CONTROLBAR:Councilmember
 "Council Member"
 END
+
 CONTROLBAR:TooltipCouncilmemberBilbo
 "Bilbo joins the councel of Elrond"
 END
@@ -112114,4 +112127,9 @@ END
 CONTROLBAR:TooltipCouncilmemberGandalf
 "Gandalf joins the councel of Elrond"
 END
+
+CONTROLBAR:TooltipCouncilSummonRing
+"Summon the current Council members of the council of the one ring"
+END
+
 
