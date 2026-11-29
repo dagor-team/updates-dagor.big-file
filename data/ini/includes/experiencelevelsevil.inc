@@ -47,7 +47,7 @@
 
 #define EVIL_BASIC_BEASTS MordorBannerSpiderling MordorSpiderling MordorSpiderlingHorde WildSpiderling WildSpiderlingForShelobh WildSpiderlingHordeForShelobh WildSpiderlingHordeForShelobhFast WildSpiderlingHordeMember WildSpiderlingHorde IsengardWargPack IsengardWargPackHorde WildWargPackHorde
 
-#define EVIL_FIRST_AGE_REGULAR_BEASTS 
+;#define EVIL_FIRST_AGE_REGULAR_BEASTS 
 
 #define EVIL_FIRST_AGE_BEST_BEASTS AngbandBabyDrake AngbandBabyDrakeHorde HeideMiniDragon HeideMiniDragonFree HeideMiniDragonHorde
 

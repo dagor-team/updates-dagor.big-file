@@ -93061,7 +93061,7 @@ CONTROLBAR:AzaghalLordofBelegost
 END
 
 CONTROLBAR:ToolTipAzaghalLordofBelegost
-"Requires: Level 5 \n All units near Azaghal are resistant to debuffs, fear and terror. \n Also gain 200% experience. \n Passive ability"
+"Requires: Level 5 \n All units near Azaghal are resistant to fear and terror. \n Also gain 200% experience. \n Passive ability"
 END
 
 CONTROLBAR:AzaghalFury
