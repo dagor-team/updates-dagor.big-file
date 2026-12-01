@@ -1507,7 +1507,7 @@ CONTROLBAR:RearGaurdofTurgon
 End
 
 CONTROLBAR:ToolTipRearGaurdofTurgon
-"Requires: Level 10 \n in a targeted area, Hurin grants all units invulnerability but are also unable to attack.\n He gains +20% speed, +30% damage and deals meta damage to enemies within the radius while also receiving meta damage \n \n Lore: \n Hurin, in the Battle of Unnumbered Tears, had bravely sacrificed his life so that Turgon the King of Gondolin could retreat."
+"Requires: Level 10 \n in a targeted area, Hurin grants all units invulnerability but are also unable to attack.\n He gains +20% speed, +30% damage, 100% armor and deals meta damage to enemies within the radius while also receiving meta damage \n \n Lore: \n Hurin, in the Battle of Unnumbered Tears, had bravely sacrificed his life so that Turgon the King of Gondolin could retreat."
 End
 
 
@@ -7719,7 +7719,35 @@ CONTROLBAR:DainLeadershipErebor
 END
 
 CONTROLBAR:ToolTipDainLeadershipErebor
-"The King of the Hill leads his troops into battle with honor and prestige \n Level 1: King Dain grants all allied infantry near him 10% damage, armor and experience \n Level 3: King Dain is protected by 4 Arkenguards \n  Level 4: King Dain grants all allied infantry near him 15% damage, armor and 20% extra experience \n Level 7: King Dain grants all allied infantry near him 20% damage, armor and 30% extra experience \n Level 10: King Dain grants all allied infantry near him 25% damage, armor and 40% extra experience \n Passive ability"
+"Dain´s everlasting stubborness goes hand in hand with his prowess \n Level 1: King Dain grants all allied infantry near him 10% damage, armor and experience \n Left-click to switch palantirs"
+END
+
+CONTROLBAR:DainLeadershipEreborAbilities
+"The last great Dwarf"
+END
+
+CONTROLBAR:TooltipDainLeadershipEreborAbilities
+"The King of Lonely Mountain leads his troops into battle with honor and prestige \n Level 3: King Dain is protected by 4 Arkenguards \n Left-click to switch palantirs"
+END
+
+CONTROLBAR:ToolTipDainLeadershipErebor2
+"The King of Lonely Mountain leads his troops into battle with honor and prestige \n Level 1: King Dain grants all allied infantry near him 10% damage, armor and experience \n Level 3: King Dain is protected by 4 Arkenguards \n  Level 4: King Dain grants all allied infantry near him 15% damage, armor and 20% extra experience \n Level 7: King Dain grants all allied infantry near him 20% damage, armor and 30% extra experience \n Level 10: King Dain grants all allied infantry near him 25% damage, armor and 40% extra experience \n Passive ability"
+END
+
+CONTROLBAR:DainLeadershipErebor
+"King of the Dwarves"
+END
+
+CONTROLBAR:ToolTipDainLeadershipErebor3
+"The King of Lonely Mountain leads his troops into battle with honor and prestige \n Level 1: King Dain grants all allied infantry near him 10% damage, armor and experience \n Level 3: King Dain is protected by 4 Arkenguards \n  Level 4: King Dain grants all allied infantry near him 15% damage, armor and 20% extra experience \n Level 7: King Dain grants all allied infantry near him 20% damage, armor and 30% extra experience \n Level 10: King Dain grants all allied infantry near him 25% damage, armor and 40% extra experience \n Passive ability"
+END
+
+CONTROLBAR:DainLeadershipErebor
+"King of the Dwarves"
+END
+
+CONTROLBAR:ToolTipDainLeadershipErebor4
+"The King of Lonely Mountain leads his troops into battle with honor and prestige \n Level 1: King Dain grants all allied infantry near him 10% damage, armor and experience \n Level 3: King Dain is protected by 4 Arkenguards \n  Level 4: King Dain grants all allied infantry near him 15% damage, armor and 20% extra experience \n Level 7: King Dain grants all allied infantry near him 20% damage, armor and 30% extra experience \n Level 10: King Dain grants all allied infantry near him 25% damage, armor and 40% extra experience \n Passive ability"
 END
 
 CONTROLBAR:DwarvenKingDainHotkey
@@ -92751,7 +92779,7 @@ CONTROLBAR:HelmHammerHandHorn
 END
 
 CONTROLBAR:ToolTipHelmHammerHandHorn
-"Requires: Level 3 \n The sound of Hammerhand's horn can freeze opponents with fear \n Left-click to activate"
+"Requires: Level 3 \n The sound of Hammerhand's horn can freeze opponents with fear and lowers their damage \n Left-click to activate"
 END
 
 CONTROLBAR:HelmHammerHandPesants
@@ -92767,7 +92795,7 @@ CONTROLBAR:HelmHammerHandLeadership
 END
 
 CONTROLBAR:ToolTipHelmHammerHandLeadership
-"Requires: Level 8 \n All infantry units, around the map, get all upgrades. \n Nearby infantry units gain 50% armor against heroic attacks. \n Passive ability"
+"Requires: Level 8 \n All Rohan units, around the map, get all upgrades. \n Nearby infantry units gain 50% armor against heroic attacks. \n Passive ability"
 END
 
 CONTROLBAR:HelmHammerHandLeadership2
