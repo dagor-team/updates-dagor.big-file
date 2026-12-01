@@ -1507,7 +1507,7 @@ CONTROLBAR:RearGaurdofTurgon
 End
 
 CONTROLBAR:ToolTipRearGaurdofTurgon
-"Requires: Level 10 \n in a targeted area, Hurin grants all units invulnerability but are also unable to attack.\n He gains +20% speed, +30% damage and deals meta damage to enemies within the radius while also receiving meta damage \n \n Lore: \n Hurin, in the Battle of Unnumbered Tears, had bravely sacrificed his life so that Turgon the King of Gondolin could retreat."
+"Requires: Level 10 \n in a targeted area, Hurin grants all units invulnerability but are also unable to attack.\n He gains +20% speed, +30% damage, 100% armor and deals meta damage to enemies within the radius while also receiving meta damage \n \n Lore: \n Hurin, in the Battle of Unnumbered Tears, had bravely sacrificed his life so that Turgon the King of Gondolin could retreat."
 End
 
 
@@ -92779,7 +92779,7 @@ CONTROLBAR:HelmHammerHandHorn
 END
 
 CONTROLBAR:ToolTipHelmHammerHandHorn
-"Requires: Level 3 \n The sound of Hammerhand's horn can freeze opponents with fear \n Left-click to activate"
+"Requires: Level 3 \n The sound of Hammerhand's horn can freeze opponents with fear and lowers their damage \n Left-click to activate"
 END
 
 CONTROLBAR:HelmHammerHandPesants
@@ -92795,7 +92795,7 @@ CONTROLBAR:HelmHammerHandLeadership
 END
 
 CONTROLBAR:ToolTipHelmHammerHandLeadership
-"Requires: Level 8 \n All infantry units, around the map, get all upgrades. \n Nearby infantry units gain 50% armor against heroic attacks. \n Passive ability"
+"Requires: Level 8 \n All Rohan units, around the map, get all upgrades. \n Nearby infantry units gain 50% armor against heroic attacks. \n Passive ability"
 END
 
 CONTROLBAR:HelmHammerHandLeadership2
