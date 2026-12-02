@@ -7591,11 +7591,11 @@ CONTROLBAR:ToolTipSpecialAbilityGildorGesang
 END
 
 CONTROLBAR:SpecialAbilityMurinKriegsschrei
-"War &Cry"
+"&Molloch"
 END
 
 CONTROLBAR:ToolTipSpecialAbilityMurinKriegsschrei
-"Requires: Level 10 \n Murin lets out a battle cry and fights more fiercly than ever, countering each enemy attack with an even more powerful counter that hits all close enemies. \n Left click to activate"
+"Requires: Level 10 \n Murin lets out a battle cry and fights more fiercly than ever, countering each enemy attack with an even more powerful counter that hits all close enemies and replenishes his health. \n Left click to activate"
 END
 
 CONTROLBAR:MurinEredMithrin
@@ -7719,7 +7719,35 @@ CONTROLBAR:DainLeadershipErebor
 END
 
 CONTROLBAR:ToolTipDainLeadershipErebor
-"The King of the Hill leads his troops into battle with honor and prestige \n Level 1: King Dain grants all allied infantry near him 10% damage, armor and experience \n Level 3: King Dain is protected by 4 Arkenguards \n  Level 4: King Dain grants all allied infantry near him 15% damage, armor and 20% extra experience \n Level 7: King Dain grants all allied infantry near him 20% damage, armor and 30% extra experience \n Level 10: King Dain grants all allied infantry near him 25% damage, armor and 40% extra experience \n Passive ability"
+"Dain´s everlasting stubborness goes hand in hand with his prowess \n Level 1: King Dain grants all allied infantry near him 10% damage, armor and experience \n Left-click to switch palantirs"
+END
+
+CONTROLBAR:DainLeadershipEreborAbilities
+"The last great Dwarf"
+END
+
+CONTROLBAR:TooltipDainLeadershipEreborAbilities
+"The King of Lonely Mountain leads his troops into battle with honor and prestige \n Level 3: King Dain is protected by 4 Arkenguards \n Left-click to switch palantirs"
+END
+
+CONTROLBAR:ToolTipDainLeadershipErebor2
+"The King of Lonely Mountain leads his troops into battle with honor and prestige \n Level 1: King Dain grants all allied infantry near him 10% damage, armor and experience \n Level 3: King Dain is protected by 4 Arkenguards \n  Level 4: King Dain grants all allied infantry near him 15% damage, armor and 20% extra experience \n Level 7: King Dain grants all allied infantry near him 20% damage, armor and 30% extra experience \n Level 10: King Dain grants all allied infantry near him 25% damage, armor and 40% extra experience \n Passive ability"
+END
+
+CONTROLBAR:DainLeadershipErebor
+"King of the Dwarves"
+END
+
+CONTROLBAR:ToolTipDainLeadershipErebor3
+"The King of Lonely Mountain leads his troops into battle with honor and prestige \n Level 1: King Dain grants all allied infantry near him 10% damage, armor and experience \n Level 3: King Dain is protected by 4 Arkenguards \n  Level 4: King Dain grants all allied infantry near him 15% damage, armor and 20% extra experience \n Level 7: King Dain grants all allied infantry near him 20% damage, armor and 30% extra experience \n Level 10: King Dain grants all allied infantry near him 25% damage, armor and 40% extra experience \n Passive ability"
+END
+
+CONTROLBAR:DainLeadershipErebor
+"King of the Dwarves"
+END
+
+CONTROLBAR:ToolTipDainLeadershipErebor4
+"The King of Lonely Mountain leads his troops into battle with honor and prestige \n Level 1: King Dain grants all allied infantry near him 10% damage, armor and experience \n Level 3: King Dain is protected by 4 Arkenguards \n  Level 4: King Dain grants all allied infantry near him 15% damage, armor and 20% extra experience \n Level 7: King Dain grants all allied infantry near him 20% damage, armor and 30% extra experience \n Level 10: King Dain grants all allied infantry near him 25% damage, armor and 40% extra experience \n Passive ability"
 END
 
 CONTROLBAR:DwarvenKingDainHotkey
@@ -91397,7 +91425,7 @@ CONTROLBAR:ThingolMagicShield
 END
 
 CONTROLBAR:ToolTipThingolMagicShield
-"Requires: Level 8 \n Hurin gave Naglumir as a gift to Thingol,\n a necklace made for Finrod Felagund by the Dwarves of Ered Luin. \n Filled with gems brought from Valinor, the necklace feels light despite its heavy weight while also granting beauty and grace.\n Thingol obtains more resistance to magic attacks. \n Passive ability"
+"Requires: Level 8 \n Hurin gave the Nauglamir as a gift to Thingol,\n a necklace made for Finrod Felagund by the Dwarves of the Ered Luin. \n Filled with gems brought from Valinor, the necklace feels light despite its heavy weight while also granting beauty and grace.\n Thingol obtains more resistance to magic attacks. \n Passive ability"
 END
 
 CONTROLBAR:ThingolWordOfPower 
@@ -91530,6 +91558,11 @@ END
 CONTROLBAR:ToolTipBelegLembas
 "Requires: Level 2 \n Melian gave Beleg Cúthalion Lembas Bread, \n a gift from his explorations.\n Beleg and nearby allied heroes are healed\n Left-click to activate"
 END
+
+CONTROLBAR:ToolTipBelegLembasC
+ "Melian gave Beleg Cúthalion Lembas Bread, \n a gift from his explorations.\n Beleg and nearby summoned allies are healed\n Left-click to activate"
+END
+
 
 CONTROLBAR:BelegCloak
 "&Cloak"
@@ -91916,7 +91949,7 @@ CONTROLBAR:SpecialAbilityBerenHunt
 END
 
 CONTROLBAR:ToolTipSpecialAbilityBerenHunt
-"Requires: Level 7 \n Beren took part in the great hunt for the werewolf Carcharoth and the Simlaril inside it s belly. Now he leads a hunt for an enemy hero, marking him and granting himself as well as any outlaws 30% more speed while chasing the target. Additionally, his hunting party as well as as all the heroes of Gondor deal double damage while near their target.\n Left-click icon then left-click on desired enemy hero"
+"Requires: Level 7 \n Beren took part in the great hunt for the werewolf Carcharoth and the Simlaril inside it s belly. Now he leads a hunt for an enemy hero, marking him and granting himself as well as any outlaws 30% more speed while chasing the target. Additionally, the heroes composing his hunting party deal double damage while near their target.\n Left-click icon then left-click on desired enemy hero"
 END
 
 CONTROLBAR:BerenArmorUpgrade
@@ -91970,6 +92003,10 @@ END
 
 CONTROLBAR:ToolTipLuthienNauglamir
 "This necklace was made for Finrod Felagund by the Dwarves of Ered LuiNain the First Age. It was filled with gems brought from Valinor and the Silmaril stolen from Morgoth.\n Level 1: \n The necklace blesses Luthien with continued health regeneration. Additionally, units and heroes around Luthien heal faster\n Level 10: \n Luthien's power becomes ever more radiant. Her attacks are larger waves of energy that also heal nearby allied units. She also reduces the recharge time of powers for all heroes by 35% \n Passive Ability"
+END
+
+CONTROLBAR:ToolTipLuthienNauglamirC
+"This necklace was made for Finrod Felagund by the Dwarves of Ered LuiNain the First Age. It was filled with gems brought from Valinor and the Silmaril stolen from Morgoth.\n Level 1: \n The necklace blesses Luthien with continued health regeneration. Additionally, units and heroes around Luthien heal faster\n Passive Ability"
 END
 
 CONTROLBAR:LuthienHair
@@ -92685,7 +92722,7 @@ CONTROLBAR:HuorLeadership
 END
 
 CONTROLBAR:ToolTipHuorLeadership
-"All enemy heroes around Huor gain +50% armor \n Passive ability"
+"All enemy heroes around Huor lose 50% armor \n Passive ability"
 END
 
 CONTROLBAR:HuorBladeMaster
@@ -92693,7 +92730,7 @@ CONTROLBAR:HuorBladeMaster
 END
 
 CONTROLBAR:ToolTipHuorBladeMaster
-"Huor used his enormous sword to strike down the forces of evil \n Huor briefly receives 50% damage for 30 seconds\n Left-click to activate"
+"Huor used his enormous sword to strike down the forces of evil \n Huor briefly receives +50% damage and armor for 30 seconds\n Left-click to activate"
 END
 
 
@@ -93061,7 +93098,7 @@ CONTROLBAR:AzaghalLordofBelegost
 END
 
 CONTROLBAR:ToolTipAzaghalLordofBelegost
-"Requires: Level 5 \n All units near Azaghal are resistant to debuffs, fear and terror. \n Also gain 200% experience. \n Passive ability"
+"Requires: Level 5 \n All units near Azaghal are resistant to fear and terror. \n Also gain 200% experience. \n Passive ability"
 END
 
 CONTROLBAR:AzaghalFury
@@ -112128,8 +112165,64 @@ CONTROLBAR:TooltipCouncilmemberGandalf
 "Gandalf joins the councel of Elrond"
 END
 
+CONTROLBAR:TooltipWCCouncilmemberGandalf
+"Gandalf joins the White Council"
+END
+
+CONTROLBAR:ToolTipWCCouncilmemberSaruman
+"Saruman joins the White Council"
+END
+
+CONTROLBAR:ToolTipWCCouncilmemberGaladriel
+"Cirdan joins the White Council"
+END
+
+CONTROLBAR:ToolTipWCCouncilmemberGaladriel
+"Galadriel joins the White Council"
+END
+
+CONTROLBAR:TooltipSQCouncilmemberBeren
+"Beren joins the quest to retake the Silmaril"
+END
+
+CONTROLBAR:TooltipSQCouncilmemberLuthien
+"Luthien joins the quest to retake the Silmaril"
+END
+
+CONTROLBAR:TooltipSQCouncilmemberFinrod
+"Finrod joins the quest to retake the Silmaril"
+END
+
+CONTROLBAR:TooltipSQCouncilmemberBeleg
+"Beleg joins the quest to retake the Silmaril"
+END
+
+CONTROLBAR:ToolTipSQCouncilmemberThingol
+"Thingol joins the quest to retake the Silmaril"
+END
+
+CONTROLBAR:TooltipBUTCouncilmemberHuor
+"Huor joins the War Council of the Nirnaeth Arnoediad"
+END
+
+CONTROLBAR:TooltipBUTCouncilmemberBeleg
+"Beleg joins the War Council of the Nirnaeth Arnoediad"
+END
+
+CONTROLBAR:TooltipBUTCouncilmemberMablung
+"Mablung joins the War Council of the Nirnaeth Arnoediad"
+END
+
+CONTROLBAR:TooltipBUTCouncilmemberHurin
+"Hurin joins the War Council of the Nirnaeth Arnoediad"
+END
+
+CONTROLBAR:ToolTipBUTCouncilmemberAzaghal
+"Azaghal joins the War Council of the Nirnaeth Arnoediad"
+END
+
 CONTROLBAR:TooltipCouncilSummonRing
-"Summon the current Council members of the council of the one ring"
+"Summon the current Council members"
 END
 
 
