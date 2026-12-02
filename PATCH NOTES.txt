@@ -6,6 +6,7 @@ Angmar:
 Isengard: 
 
 Arnor:
+-Araphant leaderships dont affect allies anymore
 
 Dwarves: 
 
