@@ -7,9 +7,10 @@ Isengard:
 
 Arnor:
 -Araphant leaderships dont affect allies anymore
+-Bloodline of Kings cooldown decrease
 
 Dwarves: 
-
+-King Dain reworked
 	
 Goblins:
 -Halftroll Swords: slight damage buff
@@ -19,7 +20,8 @@ Gondor:
 
 
 Imladris:
-
+-Council of Elrond expanded
+-Flood of Water wind loremasters: easier to place but dmg nerf and hero debuff removed
 	
 Lothlorien:
 
