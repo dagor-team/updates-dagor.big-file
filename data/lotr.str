@@ -112225,4 +112225,43 @@ CONTROLBAR:TooltipCouncilSummonRing
 "Summon the current Council members"
 END
 
+CONTROLBAR:CouncilRing
+"Council of the Ring"
+END
+
+CONTROLBAR:ToolTipCouncilRing
+"You choose to call for the Council of the Ring to gather \n The following participants are invited: Bilbo, Legolas, Boromir, Gimli, Gloin and Gandalf"
+END
+
+CONTROLBAR:CouncilWC
+"Council of the Ring"
+END
+
+CONTROLBAR:ToolTipCouncilWC
+"You choose to call for the White Council to gather \n The following participants are invited: Gandalf, Saruman and Galadriel"
+END
+
+CONTROLBAR:CouncilSQ
+"Council of the Silmaril"
+END
+
+CONTROLBAR:ToolTipCouncilSQ
+"You choose to call for the Council of the Quest to retake the Silmaril \n The following participants are invited: Beren, Luthien, Finrod Felagung, Beleg, Thingol"
+END
+
+CONTROLBAR:CouncilBUT
+"War council of the Nírnaeth Arnoediad"
+END
+
+CONTROLBAR:ToolTipCouncilBUT
+"You choose to call for the War council of the Nírnaeth Arnoediad \n The following participants are invited: Huor, Beleg, Mablung, Hurin and the King of Belegost"
+END
+
+TOOLTIP:LackUpgradeFormenosTechnology
+"Requires: Army of the Past Ages"
+END
+
+
+
+
 
