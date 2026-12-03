@@ -7719,7 +7719,7 @@ CONTROLBAR:DainLeadershipErebor
 END
 
 CONTROLBAR:ToolTipDainLeadershipErebor
-"Dain´s everlasting stubborness goes hand in hand with his prowess \n Level 1: King Dain grants all allied infantry near him 10% damage, armor and experience \n Left-click to switch palantirs"
+"Dain´s everlasting stubborness goes hand in hand with his prowess  Left-click to switch palantirs"
 END
 
 CONTROLBAR:DainLeadershipEreborAbilities
@@ -7727,11 +7727,11 @@ CONTROLBAR:DainLeadershipEreborAbilities
 END
 
 CONTROLBAR:TooltipDainLeadershipEreborAbilities
-"The King of Lonely Mountain leads his troops into battle with honor and prestige \n Level 3: King Dain is protected by 4 Arkenguards \n Left-click to switch palantirs"
+"The King of Lonely Mountain leads his troops into battle with honor and prestige \n Left-click to switch palantirs"
 END
 
 CONTROLBAR:ToolTipDainLeadershipErebor2
-"The King of Lonely Mountain leads his troops into battle with honor and prestige \n Level 1: King Dain grants all allied infantry near him 10% damage, armor and experience \n Level 3: King Dain is protected by 4 Arkenguards \n  Level 4: King Dain grants all allied infantry near him 15% damage, armor and 20% extra experience \n Level 7: King Dain grants all allied infantry near him 20% damage, armor and 30% extra experience \n Level 10: King Dain grants all allied infantry near him 25% damage, armor and 40% extra experience \n Passive ability"
+"The King of Lonely Mountain leads his troops into battle with honor and prestige \n Level 1: King Dain grants all allied infantry near him 10% damage, armor and experience \n Level 3: King Dain is protected by 4 Bodguards \n  Level 4: King Dain grants all allied infantry near him additonal 15% damage, armor and 20% extra experience \n Level 7: King Dain grants all allied infantry near him additional 20% damage, armor and 30% extra experience \n Level 10: King Dain grants all allied infantry near him additional 25% damage, armor and 40% extra experience \n Passive ability"
 END
 
 CONTROLBAR:DainLeadershipErebor
@@ -7739,7 +7739,7 @@ CONTROLBAR:DainLeadershipErebor
 END
 
 CONTROLBAR:ToolTipDainLeadershipErebor3
-"The King of Lonely Mountain leads his troops into battle with honor and prestige \n Level 1: King Dain grants all allied infantry near him 10% damage, armor and experience \n Level 3: King Dain is protected by 4 Arkenguards \n  Level 4: King Dain grants all allied infantry near him 15% damage, armor and 20% extra experience \n Level 7: King Dain grants all allied infantry near him 20% damage, armor and 30% extra experience \n Level 10: King Dain grants all allied infantry near him 25% damage, armor and 40% extra experience \n Passive ability"
+"Requires: Level 5 \n The King of Erebor personally inspects the great forges of his realm and inspires the greatest smiths of his age \n Forged Blades, Heavy Armor and Mithril Mail cost 50% less ressources \n Passive ability"
 END
 
 CONTROLBAR:DainLeadershipErebor
@@ -7747,7 +7747,7 @@ CONTROLBAR:DainLeadershipErebor
 END
 
 CONTROLBAR:ToolTipDainLeadershipErebor4
-"The King of Lonely Mountain leads his troops into battle with honor and prestige \n Level 1: King Dain grants all allied infantry near him 10% damage, armor and experience \n Level 3: King Dain is protected by 4 Arkenguards \n  Level 4: King Dain grants all allied infantry near him 15% damage, armor and 20% extra experience \n Level 7: King Dain grants all allied infantry near him 20% damage, armor and 30% extra experience \n Level 10: King Dain grants all allied infantry near him 25% damage, armor and 40% extra experience \n Passive ability"
+"Requires: Level 7 \n King Dain is the renowned and most respected dwarven leader since the old days of Khazad Dum and dwarves of all Middele earth are proud to call him king \n All dwarven units are 50% cheaper \n Passive Ability"
 END
 
 CONTROLBAR:DwarvenKingDainHotkey
