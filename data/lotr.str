@@ -112261,6 +112261,10 @@ TOOLTIP:LackUpgradeFormenosTechnology
 "Requires: Army of the Past Ages"
 END
 
+TOOLTIP:LackGimli7
+"Requires: Gimli on level 7 is on the battlefield"
+END
+
 
 
 
