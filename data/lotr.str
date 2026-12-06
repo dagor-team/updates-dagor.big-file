@@ -7439,7 +7439,7 @@ CONTROLBAR:SpecialAbilityDainHallen
 END
 
 CONTROLBAR:ToolTipSpecialAbilityDainHallen
-"Requires: Level 7 \n Dain orders the halls of his kingdom be protected at all costs\n For 30 seconds, all dwarves who are located in the vicinity of a dwarven building are invulnerable\n Left-click to activate"
+"Requires: Level 10 \n Dain orders the halls of his kingdom be protected at all costs\n For 30 seconds, all dwarven structures and all dwarves who are located in the vicinity of a dwarven building are invulnerable\n Left-click to activate"
 END
 
 CONTROLBAR:BalinLeadership
@@ -55838,7 +55838,7 @@ CONTROLBAR:HeroldIsenfurtReiterHorde
 END
 
 CONTROLBAR:ToolTipHeroldIsenfurtReiterHorde
-"Call in and command Knights of Meduseld \n Unit Type: Cavalry \n Strong vs. Infantry"
+"Requires: Stables have been built \n Call in and command Knights of Meduseld \n Unit Type: Cavalry \n Strong vs. Infantry"
 END
 
 UPGRADE:HeroldRohanWestfoldWachter
@@ -56086,7 +56086,7 @@ CONTROLBAR:ConstructRohanHauptmann
 END
 
 CONTROLBAR:ToolTipBuildRohanHauptmann
-"Requires: Barracks Level 3 \n Unit Type: Regular Infantry \n Strong vs: Versatile \n The captain can recruit swordsmen, spearmen, or cavalry from the Westfold"
+"Requires: Barracks Level 2 \n Unit Type: Regular Infantry \n Strong vs: Versatile \n The captain can recruit swordsmen, spearmen, or cavalry from the Westfold"
 END
 
 CONTROLBAR:ToolTipBuildRohanHauptmann_B
@@ -71556,7 +71556,7 @@ CONTROLBAR:ToolTipSummonRoyalGuard
 END
 
 CONTROLBAR:ToolTipSummonRoyalGuardEreborNew
-"Requires: Level 10 \n As King of the Dwarves, Dain calls 4 Guardian battalions from Erebor and 1 Earth Hammer \n Left-click on the icon, and then click a passable area"
+"Requires: Level 7 \n As King of the Dwarves, Dain calls 3 Guardian battalions from Erebor and 1 Earth Hammer \n Left-click on the icon, and then click a passable area"
 END
 
 CONTROLBAR:MightyRage
@@ -71564,7 +71564,7 @@ CONTROLBAR:MightyRage
 END
 
 CONTROLBAR:ToolTipMightyRage
-"Requires: Level 3 \n Heals targeted units \n Targeted units gain +50% damage and +50% armor \n Left-click icon then left-click on target units \n Does not stack"
+"Requires: Level 3 \n Heals targeted units \n Targeted units gain +50% damage and +50% armor \n Left-click icon then left-click on target units \n"
 END
 
 CONTROLBAR:KhazadSiege

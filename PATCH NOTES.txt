@@ -2,8 +2,11 @@ Patchnotes 4.11.2026:
 
 
 Angmar:
+-Zaphragor Level 10: CHanged from paralyze to pin. Damage type changed to magic. Slight buff against heroes
 
 Isengard: 
+-Boldug level 10: +30%damage
+-Thuringwethil Bite: Added Lifesteal
 
 Arnor:
 -Araphant leaderships dont affect allies anymore
@@ -22,13 +25,17 @@ Gondor:
 Imladris:
 -Council of Elrond expanded
 -Flood of Water wind loremasters: easier to place but dmg nerf and hero debuff removed
+-Library Buildcost +500
 	
 Lothlorien:
 
 Mordor:
 
 Rohan: 
--Hurin level 2 and 10 buff	
+-Hurin level 2 and 10 buff
+-Fire arrows moved to the armory level 2
+-Rohan Captains moved to level 2 barracks
+-Rohan captains can only summon cav if stables have been built	
 	
 General:
 
