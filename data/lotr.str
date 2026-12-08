@@ -17332,6 +17332,14 @@ CONTROLBAR:ToolTipSpecialAbilityGimliSturheit
 "Requires: Level 8 \n The stubbornness of the dwarves is unsurpassed, however Gimli's stubborness is even more unique.\n Gimli taunts nearby enemies. Angered by his remarks, they begin to target him exclusively.\n For 30 seconds, affected enemies only attack Gimli, have 50% less armor and 50% less life, but gain 25% attack and fear resistance.\n Left-click to activate"
 END
 
+CONTROLBAR:GimliGateDefense
+"Gate Defense"
+END
+
+CONTROLBAR:ToolTipGimliGateDefense
+"Gimli´s attacks heal allied buildings in a medium radius for 3% of their max health. \n\n Does not get canceled by Slayer. \n Passive ability"
+END
+
 CONTROLBAR:SpecialAbilityUnterwandern
 "Infiltration"
 END
