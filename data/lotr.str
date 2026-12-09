@@ -3981,7 +3981,7 @@ UPGRADE:FavourArvedui
 END
 
 TOOLTIP:FavourArvedui
-"Favour of Arvedui"
+"Favoured"
 END
 
 UPGRADE:GeschenkeLoriens
@@ -112271,6 +112271,10 @@ END
 
 TOOLTIP:LackGimli7
 "Requires: Gimli on level 7 is on the battlefield"
+END
+
+UPGRADE:CouncilSelecion
+"Council Invitations"
 END
 
 
