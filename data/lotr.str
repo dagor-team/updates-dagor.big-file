@@ -97701,8 +97701,13 @@ CONTROLBAR:BuildThargelionCavalaryHorde
 END
 
 CONTROLBAR:ToolTipBuilThargelionCavalaryHorde
+"Requires: Thargelion Fortress level 2 \n Unit Type: First Age Cavalry \n Class: Medium Cavalry \n Strong vs: Swordsmen, Archers, Structures"
+END
+
+CONTROLBAR:ToolTipBuilThargelionCavalaryHordeIsen
 "Unit Type: First Age Cavalry \n Class: Medium Cavalry \n Strong vs: Swordsmen, Archers, Structures"
 END
+
 
 BANNERUI:ThargelionCavalary
 "Thargelion Cavalry"
