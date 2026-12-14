@@ -28,6 +28,7 @@ Imladris:
 -Library Buildcost +500
 	
 Lothlorien:
+-Inn units fixed
 
 Mordor:
 
