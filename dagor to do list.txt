@@ -27,6 +27,7 @@ TIER_4        700000 -> 12
 
 PRIORITIES:
 
+Check the game engine calculations of crush weapon conversions based on dmg type
 
 HARAD:
 desert terrain instead of frozen made with earthquake bits - switch FX - 10 pp - speed and damage buff, speed and trample debuff - palando buff it - DONE

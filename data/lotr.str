@@ -15701,7 +15701,7 @@ CONTROLBAR:ToolTipSpinnendaseinDebuff
 END
 
 CONTROLBAR:TooltipGoblinKingSkullTotemKing
-"Requires: Level 2 \n The ruler of the Misty Mountains places a skull totem on the battlefield \n Goblin units near the Skull Totem will deal +25% damage \n If Gorkil has been crowned, The Skull Totem will give +40% damage to goblin units and heroes near the totem \n Left-click on the desired target area"
+"Requires: Level 2 \n The ruler of the Misty Mountains places a skull totem on the battlefield \n Goblin units near the Skull Totem will deal +25% damage \n If Gorkil has been crowned, The Skull Totem will give +50% damage to goblin units and heroes near the totem \n Left-click on the desired target area"
 END
 
 CONTROLBAR:ConstructWildZuchtspinnenHorde
@@ -65988,7 +65988,7 @@ TOOLTIP:LackHerrscherNebelbergeGorkil_Neu
 END
 
 CONTROLBAR:ToolTipPurchaseHerrscherNebelbergeGorkil
-"Effects: Spider Riders are now available in the Spider Pit.\n Gorkil receives enhanced abilities and goblins and half-trolls with poison weapons deal additional damage.\n Gorkil gains 30% armor and 1200 health."
+"Effects: Spider Riders are now available in the Spider Pit.\n Gorkil receives enhanced abilities and goblins and half-trolls with poison weapons deal additional damage.\n Poisons arrows and Venom sacks are unlocked by default.\n Gorkil gains 30% armor and 1200 health."
 END
 
 UPGRADE:AzogKrone
