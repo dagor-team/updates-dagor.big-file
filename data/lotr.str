@@ -3981,7 +3981,7 @@ UPGRADE:FavourArvedui
 END
 
 TOOLTIP:FavourArvedui
-"Favour of Arvedui"
+"Favoured"
 END
 
 UPGRADE:GeschenkeLoriens
@@ -15701,7 +15701,7 @@ CONTROLBAR:ToolTipSpinnendaseinDebuff
 END
 
 CONTROLBAR:TooltipGoblinKingSkullTotemKing
-"Requires: Level 2 \n The ruler of the Misty Mountains places a skull totem on the battlefield \n Goblin units near the Skull Totem will deal +25% damage \n If Gorkil has been crowned, The Skull Totem will give +40% damage to goblin units and heroes near the totem \n Left-click on the desired target area"
+"Requires: Level 2 \n The ruler of the Misty Mountains places a skull totem on the battlefield \n Goblin units near the Skull Totem will deal +25% damage \n If Gorkil has been crowned, The Skull Totem will give +50% damage to goblin units and heroes near the totem \n Left-click on the desired target area"
 END
 
 CONTROLBAR:ConstructWildZuchtspinnenHorde
@@ -17330,6 +17330,14 @@ END
 
 CONTROLBAR:ToolTipSpecialAbilityGimliSturheit
 "Requires: Level 8 \n The stubbornness of the dwarves is unsurpassed, however Gimli's stubborness is even more unique.\n Gimli taunts nearby enemies. Angered by his remarks, they begin to target him exclusively.\n For 30 seconds, affected enemies only attack Gimli, have 50% less armor and 50% less life, but gain 25% attack and fear resistance.\n Left-click to activate"
+END
+
+CONTROLBAR:GimliGateDefense
+"Gate Defense"
+END
+
+CONTROLBAR:ToolTipGimliGateDefense
+"Gimli´s attacks heal allied buildings in a medium radius for 3% of their max health. \n\n Does not get canceled by Slayer. \n Passive ability"
 END
 
 CONTROLBAR:SpecialAbilityUnterwandern
@@ -65980,7 +65988,7 @@ TOOLTIP:LackHerrscherNebelbergeGorkil_Neu
 END
 
 CONTROLBAR:ToolTipPurchaseHerrscherNebelbergeGorkil
-"Effects: Spider Riders are now available in the Spider Pit.\n Gorkil receives enhanced abilities and goblins and half-trolls with poison weapons deal additional damage.\n Gorkil gains 30% armor and 1200 health."
+"Effects: Spider Riders are now available in the Spider Pit.\n Gorkil receives enhanced abilities and goblins and half-trolls with poison weapons deal additional damage.\n Poisons arrows and Venom sacks are unlocked by default.\n Gorkil gains 30% armor and 1200 health."
 END
 
 UPGRADE:AzogKrone
@@ -97693,8 +97701,13 @@ CONTROLBAR:BuildThargelionCavalaryHorde
 END
 
 CONTROLBAR:ToolTipBuilThargelionCavalaryHorde
+"Requires: Thargelion Fortress level 2 \n Unit Type: First Age Cavalry \n Class: Medium Cavalry \n Strong vs: Swordsmen, Archers, Structures"
+END
+
+CONTROLBAR:ToolTipBuilThargelionCavalaryHordeIsen
 "Unit Type: First Age Cavalry \n Class: Medium Cavalry \n Strong vs: Swordsmen, Archers, Structures"
 END
+
 
 BANNERUI:ThargelionCavalary
 "Thargelion Cavalry"
@@ -112263,6 +112276,10 @@ END
 
 TOOLTIP:LackGimli7
 "Requires: Gimli on level 7 is on the battlefield"
+END
+
+UPGRADE:CouncilSelecion
+"Council Invitations"
 END
 
 

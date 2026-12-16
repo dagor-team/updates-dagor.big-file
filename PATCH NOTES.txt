@@ -7,6 +7,7 @@ Angmar:
 Isengard: 
 -Boldug level 10: +30%damage
 -Thuringwethil Bite: Added Lifesteal
+-Wormtongue price: 1k ->1.2k, -25% damage
 
 Arnor:
 -Araphant leaderships dont affect allies anymore
@@ -14,6 +15,9 @@ Arnor:
 
 Dwarves: 
 -King Dain reworked
+-Azaghal level 1 damage nerf but cooldown decrease
+-Smites and seven fathers cannot be picked up by flyers anymore
+
 	
 Goblins:
 -Halftroll Swords: slight damage buff
@@ -26,8 +30,11 @@ Imladris:
 -Council of Elrond expanded
 -Flood of Water wind loremasters: easier to place but dmg nerf and hero debuff removed
 -Library Buildcost +500
+-Archer damage nerf
 	
 Lothlorien:
+-Inn units fixed
+-wine dressers cost no cp
 
 Mordor:
 
@@ -35,9 +42,15 @@ Rohan:
 -Hurin level 2 and 10 buff
 -Fire arrows moved to the armory level 2
 -Rohan Captains moved to level 2 barracks
--Rohan captains can only summon cav if stables have been built	
+-Rohan captains can only summon cav if stables have been built
+-taniquentil captains cannot be picked up anymore
+
 	
 General:
+-Valar Summon starts on cooldown
+-Valar Cooldown: -30%
+-Trolls trample nerf
+-huor fix
 
 
 
