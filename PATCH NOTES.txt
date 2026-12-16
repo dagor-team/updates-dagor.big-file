@@ -30,7 +30,7 @@ Imladris:
 -Council of Elrond expanded
 -Flood of Water wind loremasters: easier to place but dmg nerf and hero debuff removed
 -Library Buildcost +500
--Archer damage nerf
+-Archers cost: +300; hp buff
 	
 Lothlorien:
 -Inn units fixed
