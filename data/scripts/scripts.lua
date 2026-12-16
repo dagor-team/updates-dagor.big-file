@@ -14,6 +14,93 @@ function RadiateUncontrollableFear( self )
     ObjectBroadcastEventToEnemies( self, "BeUncontrollablyAfraid", 350 )
 end
 
+-- Durburz: Hunt Them Down. The weapon primes only the caster's guards.
+-- A guard stores itself until the actual target arrives. This also gives
+-- native slave orders a timeout when a victim has no scripted event list.
+DurburzHuntTargets = {}
+DurburzHuntTeams = {}
+
+function DurburzBodyguardReady(self)
+    if DurburzHuntTargets[self] == nil then
+        DurburzHuntTargets[self] = self
+    end
+end
+
+function BroadcastDurburzHunt(self, caster)
+    if caster == nil or not ObjectTestModelCondition(self, "USER_13") then
+        return
+    end
+    DurburzHuntTeams[self] = ObjectTeamName(caster) or ""
+    -- This radius is for the initial handoff only.
+    ObjectBroadcastEventToEnemies(self, "DurburzHuntTarget", 900)
+end
+
+-- Some scripted events have no sender. Only guards waiting for their
+-- first order may accept a handoff from the victim's condition alone.
+function DurburzHuntVictimReady(self)
+    if DurburzHuntTeams[self] == nil then
+        DurburzHuntTeams[self] = self
+        ObjectBroadcastEventToEnemies(self, "DurburzHuntTarget", 900)
+    end
+end
+
+function DurburzBodyguardAttack(self, other)
+    if other == nil or not ObjectTestModelCondition(self, "USER_14") then
+        return
+    end
+    if DurburzHuntTeams[other] == other then
+        if DurburzHuntTargets[self] ~= self then
+            return
+        end
+    elseif DurburzHuntTeams[other] ~= (ObjectTeamName(self) or "") then
+        return
+    end
+    if DurburzHuntTargets[self] ~= nil and DurburzHuntTargets[self] ~= self then
+        return
+    end
+    DurburzHuntTargets[self] = other
+    ExecuteAction("NAMED_SET_STRICT_CONTROL_ENABLED", self, true)
+    ExecuteAction("NAMED_ATTACK_NAMED", self, other)
+end
+
+-- Reissue only on the transition to idle, never on a polling timer.
+function DurburzBodyguardResume(self)
+    local target = DurburzHuntTargets[self]
+    if target ~= nil and target ~= self and DurburzHuntTeams[target] ~= nil then
+        ExecuteAction("NAMED_ATTACK_NAMED", self, target)
+    end
+end
+
+function BroadcastDurburzHuntEnd(self)
+    if DurburzHuntTeams[self] == nil then
+        return
+    end
+    DurburzHuntTeams[self] = nil
+    ObjectBroadcastEventToEnemies(self, "DurburzHuntEnded", 99999)
+end
+
+function DurburzBodyguardRelease(self)
+    local target = DurburzHuntTargets[self]
+    if target == nil then
+        return
+    end
+    DurburzHuntTargets[self] = nil
+    if target ~= self then
+        ExecuteAction("NAMED_SET_STRICT_CONTROL_ENABLED", self, false)
+    end
+    ExecuteAction("NAMED_STOP_FLUSH", self)
+end
+
+function DurburzBodyguardStop(self, other)
+    if other ~= nil and DurburzHuntTargets[self] == other then
+        DurburzBodyguardRelease(self)
+    end
+end
+
+function DurburzBodyguardDestroyed(self)
+    DurburzHuntTargets[self] = nil
+end
+
 function RadiateGateDamageFear(self)
     ObjectBroadcastEventToAllies(self, "BeAfraidOfGateDamaged", 200)
 end
@@ -1791,90 +1878,4 @@ end
 
 function OnSecondDurinDisable(self)
     ObjectGrantUpgrade( self, "Upgrade_PlantShield" )
-end
--- Durburz: Hunt Them Down. The weapon primes only the caster's guards.
--- A guard stores itself until the actual target arrives. This also gives
--- native slave orders a timeout when a victim has no scripted event list.
-DurburzHuntTargets = {}
-DurburzHuntTeams = {}
-
-function DurburzBodyguardReady(self)
-    if DurburzHuntTargets[self] == nil then
-        DurburzHuntTargets[self] = self
-    end
-end
-
-function BroadcastDurburzHunt(self, caster)
-    if caster == nil or not ObjectTestModelCondition(self, "USER_13") then
-        return
-    end
-    DurburzHuntTeams[self] = ObjectTeamName(caster) or ""
-    -- This radius is for the initial handoff only.
-    ObjectBroadcastEventToEnemies(self, "DurburzHuntTarget", 900)
-end
-
--- Some scripted events have no sender. Only guards waiting for their
--- first order may accept a handoff from the victim's condition alone.
-function DurburzHuntVictimReady(self)
-    if DurburzHuntTeams[self] == nil then
-        DurburzHuntTeams[self] = self
-        ObjectBroadcastEventToEnemies(self, "DurburzHuntTarget", 900)
-    end
-end
-
-function DurburzBodyguardAttack(self, other)
-    if other == nil or not ObjectTestModelCondition(self, "USER_14") then
-        return
-    end
-    if DurburzHuntTeams[other] == other then
-        if DurburzHuntTargets[self] ~= self then
-            return
-        end
-    elseif DurburzHuntTeams[other] ~= (ObjectTeamName(self) or "") then
-        return
-    end
-    if DurburzHuntTargets[self] ~= nil and DurburzHuntTargets[self] ~= self then
-        return
-    end
-    DurburzHuntTargets[self] = other
-    ExecuteAction("NAMED_SET_STRICT_CONTROL_ENABLED", self, true)
-    ExecuteAction("NAMED_ATTACK_NAMED", self, other)
-end
-
--- Reissue only on the transition to idle, never on a polling timer.
-function DurburzBodyguardResume(self)
-    local target = DurburzHuntTargets[self]
-    if target ~= nil and target ~= self and DurburzHuntTeams[target] ~= nil then
-        ExecuteAction("NAMED_ATTACK_NAMED", self, target)
-    end
-end
-
-function BroadcastDurburzHuntEnd(self)
-    if DurburzHuntTeams[self] == nil then
-        return
-    end
-    DurburzHuntTeams[self] = nil
-    ObjectBroadcastEventToEnemies(self, "DurburzHuntEnded", 99999)
-end
-
-function DurburzBodyguardRelease(self)
-    local target = DurburzHuntTargets[self]
-    if target == nil then
-        return
-    end
-    DurburzHuntTargets[self] = nil
-    if target ~= self then
-        ExecuteAction("NAMED_SET_STRICT_CONTROL_ENABLED", self, false)
-    end
-    ExecuteAction("NAMED_STOP_FLUSH", self)
-end
-
-function DurburzBodyguardStop(self, other)
-    if other ~= nil and DurburzHuntTargets[self] == other then
-        DurburzBodyguardRelease(self)
-    end
-end
-
-function DurburzBodyguardDestroyed(self)
-    DurburzHuntTargets[self] = nil
 end

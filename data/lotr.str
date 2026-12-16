@@ -8371,7 +8371,7 @@ CONTROLBAR:ToolTipSpecialAbilityGlorfindelBalrogkiller_New
 END
 
 CONTROLBAR:BolgsLeibgarde
-"Hunt Them Down"
+"Durbaghash Uruks"
 END
 
 CONTROLBAR:GenericMountTooltipHama
@@ -8403,15 +8403,15 @@ CONTROLBAR:LW_ToolTipBuild_BruchtalWaffenmeisterHorde
 END
 
 CONTROLBAR:BolgsLeibgardeKing
-"Hunt Them Down"
+"Durburzs Bodyguard"
 END
 
 CONTROLBAR:ToolTipBolgsLeibgarde
-"Requires: Level 10 \n Passive: Six pikemen guard Durburz. \n Left-click an enemy hero or unit to send your guards into a frenzy. They pursue that enemy for up to 20 seconds, then return to Durburz. \n Cooldown: 2 minutes"
+"Requires: Level 10 \n Durburz is now protected by half-trolls of Misty Mountains. \n He can order them into battle for 20 seconds targeting his chosen enemy. \n Left-click on the target enemy"
 END
 
 CONTROLBAR:ToolTipBolgsLeibgardeKing
-"Requires: Level 10 \n Passive: Six pikemen and six swordsmen guard Durburz. \n Left-click an enemy hero or unit to send your guards into a frenzy. They pursue that enemy for up to 20 seconds, then return to Durburz. \n Cooldown: 2 minutes"
+"Requires: Level 10 \n Durburzs is now protected by half-trolls and elite swordsmen of Misty Mountains. \n He can order them into battle for 20 seconds targeting his chosen enemy. \n Left-click on the target enemy"
 END
 
 CONTROLBAR:ShelobRecruitMod
@@ -65969,6 +65969,10 @@ END
 
 CONTROLBAR:PurchaseHerrscherNebelbergeDurbutz
 "Crown Durburz"
+END
+
+TOOLTIP:LackHerrscherNebelbergeDurbutz
+"Requires: Durburz crowned king"
 END
 
 TOOLTIP:LackHerrscherNebelbergeBolg_Neu
