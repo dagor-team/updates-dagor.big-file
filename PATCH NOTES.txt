@@ -7,6 +7,7 @@ Angmar:
 Isengard: 
 -Boldug level 10: +30%damage
 -Thuringwethil Bite: Added Lifesteal
+-Wormtongue price: 1k ->1.2k, -25% damage
 
 Arnor:
 -Araphant leaderships dont affect allies anymore
