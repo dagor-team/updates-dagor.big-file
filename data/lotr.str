@@ -7575,7 +7575,7 @@ CONTROLBAR:ToolTipSpecialAbilityGildorScout
 END
 
 CONTROLBAR:GildorSkirmish
-"Helping Hand (&E)"
+"Helping Hand (&L)"
 END
 
 CONTROLBAR:ToolTipGildorSkirmish
@@ -7583,7 +7583,7 @@ CONTROLBAR:ToolTipGildorSkirmish
 END
 
 CONTROLBAR:SpecialAbilityGildorGesang
-"Gildor's Singing (&R)"
+"Gildor's Singing (&Z)"
 END
 
 CONTROLBAR:ToolTipSpecialAbilityGildorGesang
