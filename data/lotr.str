@@ -45759,6 +45759,11 @@ GUI:Corsair_Discount
 "Corsair Discount: -%d%%"
 END
 
+GUI:Dwarven_Discount
+"Dwarven Discount: -%d%%"
+END
+
+
 APT:YourArmy
 "Your Army"
 END
@@ -91973,7 +91978,7 @@ CONTROLBAR:ToolTipBerenArmorUpgrade
 END
 
 CONTROLBAR:BerenAngrist
-"A%ngrist"
+"Angrist"
 END
 
 CONTROLBAR:ToolTipBerenAngrist
