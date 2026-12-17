@@ -36,6 +36,7 @@ Imladris:
 Lothlorien:
 -Inn units fixed
 -wine dressers cost no cp
+-mirkwood pikes stat buff, cost 500->450
 
 Mordor:
 
