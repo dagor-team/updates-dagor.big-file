@@ -55817,6 +55817,14 @@ UPGRADE:RohanAxes
 "Axes"
 END
 
+CONTROLBAR:ToolTipPurchaseRohanPitchforks
+"Equip drafted peasants with two-handed pitchforks against cavalry. \n Choose either Axes or Pitchforks for this battalion."
+END
+
+TOOLTIP:RohanPitchforksRequiresDraft
+"Use Draft on these peasants to unlock Pitchforks."
+END
+
 TOOLTIP:RohanPitchforks
 "Pitchforks"
 END
