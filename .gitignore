@@ -1,2 +1,7 @@
 
 data/ini/object/goodfaction/structures/imladris/eregionforge.ini
+
+# Local AI modding harness
+/AGENTS.md
+/.agents/
+/.vscode/tasks.json

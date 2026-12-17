@@ -229,7 +229,7 @@
         </ModelConditionEvent>
 		
 		<ModelConditionEvent Name="ModelConditionNOTUSER_11">
-                <Conditions>-USER_11/Conditions>
+                <Conditions>-USER_11</Conditions>
         </ModelConditionEvent>
 		
 		<ModelConditionEvent Name="ModelConditionUSER_12">
@@ -535,7 +535,6 @@
     </EventList>
 
     <EventList Name="GwaihirFunctions">
-       <!--  <EventHandler EventName="ModelConditionUSER_8" ScriptFunctionName="OnSchmiedekunstZwillinge" DebugSingleStep="false"/>
        <!--  <EventHandler EventName="ModelConditionUSER_8" ScriptFunctionName="OnSchmiedekunstZwillinge" DebugSingleStep="false"/> -->
          <EventHandler EventName="BeScary" ScriptFunctionName="RadiateTerrorEx" DebugSingleStep="false"/>
     </EventList>
@@ -598,7 +597,7 @@
         <!-- This contains events specific to the GoblinArcherFunctions. Kris -->
         <EventHandler EventName="BeAfraidOfPhial"            ScriptFunctionName="MordorFighterBecomeAfraidOfPhial"            DebugSingleStep="false"/>
         <EventHandler EventName="BeUncontrollablyAfraid"    ScriptFunctionName="MordorFighterBecomeUncontrollablyAfraid"     DebugSingleStep="false"/>
-        <!-- <EventHandler EventName="OnCreated"                ScriptFunctionName="OnWildGoblinArcherCreated" DebugSingleStep="false"/ -->        
+        <!-- <EventHandler EventName="OnCreated"                ScriptFunctionName="OnWildGoblinArcherCreated" DebugSingleStep="false"/> -->
     </EventList>
  
  
@@ -741,8 +740,8 @@
     </EventList>
 
     <EventList Name="NeutralGollum_RingStealerFunctions" Inherit="BaseScriptFunctions">
-        <!-- <EventHandler EventName="OnDamaged" ScriptFunctionName="NeutralGollum_RingStealerDamaged" DebugSingleStep="false"/>  
-        <!-- <EventHandler EventName="OnSlaughtered" ScriptFunctionName="NeutralGollum_RingStealerSlaughtered" DebugSingleStep="false"/>  
+        <!-- <EventHandler EventName="OnDamaged" ScriptFunctionName="NeutralGollum_RingStealerDamaged" DebugSingleStep="false"/> -->
+        <!-- <EventHandler EventName="OnSlaughtered" ScriptFunctionName="NeutralGollum_RingStealerSlaughtered" DebugSingleStep="false"/> -->
     </EventList>
 
     <EventList Name="NeutralGollum_RingStealerFrodoFunctions" Inherit="BaseScriptFunctions">
@@ -881,7 +880,7 @@
     </EventList>
 
     <EventList Name="KotDFunctions" Inherit="BaseScriptFunctions">
-        <!-- EventHandler EventName="BeAfraidOfPhial" ScriptFunctionName="MordorFighterBecomeAfraidOfPhial"            DebugSingleStep="false"/>
+        <!-- EventHandler EventName="BeAfraidOfPhial" ScriptFunctionName="MordorFighterBecomeAfraidOfPhial"            DebugSingleStep="false"/> -->
         <EventHandler EventName="OnCreated" ScriptFunctionName="OnAragornCreated" DebugSingleStep="false"/>
     </EventList>
 
@@ -896,7 +895,7 @@
     </EventList> 
 
     <EventList Name="StreicherFunctions">
-       <!--  <EventHandler EventName="ModelConditionUSER_8" ScriptFunctionName="OnSchmiedekunstZwillinge" DebugSingleStep="false"/>
+       <!--  <EventHandler EventName="ModelConditionUSER_8" ScriptFunctionName="OnSchmiedekunstZwillinge" DebugSingleStep="false"/> -->
     </EventList>
 
     <EventList Name="HalbaradFunctions">
@@ -946,7 +945,7 @@
         <!-- This contains events specific to the Gondor Fighter horde member. jba -->
         <EventHandler EventName="OnCreated"                ScriptFunctionName="OnDwarvenGuardianCreated" DebugSingleStep="false"/>
         <EventHandler EventName="DamagedState"             ScriptFunctionName="BecomeDamagedState" DebugSingleStep="false"/>
-        <!-- <EventHandler EventName="DamagedStateAfter"        ScriptFunctionName="BecomeDamagedStateAfter" DebugSingleStep="false"/>
+        <!-- <EventHandler EventName="DamagedStateAfter"        ScriptFunctionName="BecomeDamagedStateAfter" DebugSingleStep="false"/> -->
     </EventList>
 
     <EventList Name="GoblinFighterFunctions" Inherit="MordorFighterFunctions">
