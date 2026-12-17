@@ -3,6 +3,7 @@ Patchnotes 4.11.2026:
 
 Angmar:
 -Zaphragor Level 10: CHanged from paralyze to pin. Damage type changed to magic. Slight buff against heroes
+-Thrallmaster armor nerf, but passive heal
 
 Isengard: 
 -Boldug level 10: +30%damage
@@ -30,11 +31,13 @@ Imladris:
 -Council of Elrond expanded
 -Flood of Water wind loremasters: easier to place but dmg nerf and hero debuff removed
 -Library Buildcost +500
--Archer damage nerf
+-Archers cost: +300; hp buff
+-Blinding light damage nerf, debuff against archers fixed
 	
 Lothlorien:
 -Inn units fixed
 -wine dressers cost no cp
+-mirkwood pikes stat buff, cost 500->450
 
 Mordor:
 

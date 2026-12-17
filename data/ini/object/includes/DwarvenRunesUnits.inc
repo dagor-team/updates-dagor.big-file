@@ -26,7 +26,7 @@
         AllowFilter          = ANY -HERO +INFANTRY -STRUCTURE -MACHINE SAME_PLAYER
         HealFX               = FX_SpellHealUnitHealBuff
         UpgradeRequired = Upgrade_ZwergenschmiedReichtum ;SUB_L006D4C30:String (Upgrade)  
-        NonStackable = Yes
+        NonStackable = No
     End
 
     Behavior = BannerCarrierUpdate Runesreplentish1UpdateModuleTag
