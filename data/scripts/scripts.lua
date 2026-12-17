@@ -14,80 +14,115 @@ function RadiateUncontrollableFear( self )
     ObjectBroadcastEventToEnemies( self, "BeUncontrollablyAfraid", 350 )
 end
 
--- Durburz: Hunt Them Down. The weapon primes only the caster's guards.
--- A guard stores itself until the actual target arrives. This also gives
--- native slave orders a timeout when a victim has no scripted event list.
+-- Durburz: Hunt Them Down.
+-- The numbered Leibgarde templates remain ordinary slaved guards and are never
+-- controlled by this Lua. DurburzHuntOrder first converts them into the
+-- independent Leibgarde template, then USER_14 activates the hunt logic here.
 DurburzHuntTargets = {}
 DurburzHuntTeams = {}
 
+-- Called only on an independent Leibgarde when USER_14 is applied.
+-- USER_14 is the guard-side 20 second Hunt Them Down state.
 function DurburzBodyguardReady(self)
+    if not ObjectTestModelCondition(self, "USER_14") then
+        return
+    end
+
     if DurburzHuntTargets[self] == nil then
+        -- self is a sentinel meaning: active guard, target not handed over yet.
         DurburzHuntTargets[self] = self
     end
+
+    ObjectSetEnragedState(self, true)
 end
 
+-- DurburzHuntHit is sent to the selected victim by the weapon after USER_13
+-- has marked it. Store which player's Durburz initiated this hunt and hand the
+-- victim to nearby converted guards.
 function BroadcastDurburzHunt(self, caster)
     if caster == nil or not ObjectTestModelCondition(self, "USER_13") then
         return
     end
+
     DurburzHuntTeams[self] = ObjectTeamName(caster) or ""
-    -- This radius is for the initial handoff only.
     ObjectBroadcastEventToEnemies(self, "DurburzHuntTarget", 900)
 end
 
--- Some scripted events have no sender. Only guards waiting for their
--- first order may accept a handoff from the victim's condition alone.
+-- USER_13 can become active before the weapon's LuaEventNugget is processed.
+-- Only rebroadcast here if BroadcastDurburzHunt has already registered the
+-- caster's team; otherwise BroadcastDurburzHunt itself performs the handoff.
 function DurburzHuntVictimReady(self)
-    if DurburzHuntTeams[self] == nil then
-        DurburzHuntTeams[self] = self
+    if not ObjectTestModelCondition(self, "USER_13") then
+        return
+    end
+
+    if DurburzHuntTeams[self] ~= nil then
         ObjectBroadcastEventToEnemies(self, "DurburzHuntTarget", 900)
     end
 end
 
 function DurburzBodyguardAttack(self, other)
-    if other == nil or not ObjectTestModelCondition(self, "USER_14") then
+    if other == nil then
         return
     end
-    if DurburzHuntTeams[other] == other then
-        if DurburzHuntTargets[self] ~= self then
-            return
-        end
-    elseif DurburzHuntTeams[other] ~= (ObjectTeamName(self) or "") then
+
+    -- Only converted guards whose USER_14 hunt state is active may accept the
+    -- order, and only the currently USER_13-marked victim may become a target.
+    if not ObjectTestModelCondition(self, "USER_14") then
         return
     end
+    if not ObjectTestModelCondition(other, "USER_13") then
+        return
+    end
+
+    local huntTeam = DurburzHuntTeams[other]
+    if huntTeam == nil or huntTeam ~= (ObjectTeamName(self) or "") then
+        return
+    end
+
+    -- Do not let another broadcast replace an already assigned hunt target.
     if DurburzHuntTargets[self] ~= nil and DurburzHuntTargets[self] ~= self then
         return
     end
+
     DurburzHuntTargets[self] = other
     ExecuteAction("NAMED_SET_STRICT_CONTROL_ENABLED", self, true)
     ExecuteAction("NAMED_ATTACK_NAMED", self, other)
 end
 
--- Reissue only on the transition to idle, never on a polling timer.
+-- If the forced attack temporarily drops to idle, reissue the exact same target.
 function DurburzBodyguardResume(self)
     local target = DurburzHuntTargets[self]
-    if target ~= nil and target ~= self and DurburzHuntTeams[target] ~= nil then
-        ExecuteAction("NAMED_ATTACK_NAMED", self, target)
+    if target == nil or target == self then
+        return
     end
+
+    if not ObjectTestModelCondition(self, "USER_14")
+        or not ObjectTestModelCondition(target, "USER_13")
+        or DurburzHuntTeams[target] == nil then
+        DurburzBodyguardRelease(self)
+        return
+    end
+
+    ExecuteAction("NAMED_ATTACK_NAMED", self, target)
 end
 
+-- Called when the victim dies while USER_13 is active or when USER_13 expires.
 function BroadcastDurburzHuntEnd(self)
     if DurburzHuntTeams[self] == nil then
         return
     end
+
     DurburzHuntTeams[self] = nil
     ObjectBroadcastEventToEnemies(self, "DurburzHuntEnded", 99999)
 end
 
+-- Single cleanup path for both endings: victim death/expiry and USER_14 timeout.
+-- The transformed Leibgarde remains an independent unit after this function.
 function DurburzBodyguardRelease(self)
-    local target = DurburzHuntTargets[self]
-    if target == nil then
-        return
-    end
     DurburzHuntTargets[self] = nil
-    if target ~= self then
-        ExecuteAction("NAMED_SET_STRICT_CONTROL_ENABLED", self, false)
-    end
+    ExecuteAction("NAMED_SET_STRICT_CONTROL_ENABLED", self, false)
+    ObjectSetEnragedState(self, false)
     ExecuteAction("NAMED_STOP_FLUSH", self)
 end
 
@@ -440,6 +475,10 @@ end
 
 function GandalfTriggerWizardBlast(self)
     ObjectCreateAndFireTempWeapon(self, "GandalfWizardBlast")
+end
+
+function ObjectTriggerTransformation(self)
+	ObjectDoSpecialPower(self, "SpecialAbilityGandalfGeprufte")
 end
 
 function ObjectTriggerEnrageEnemies(self)
