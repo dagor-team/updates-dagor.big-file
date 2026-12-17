@@ -16,12 +16,15 @@ Arnor:
 
 Dwarves: 
 -King Dain reworked
--Azaghal level 1 damage nerf but cooldown decrease
+-Azaghal level 1 damage nerf but cooldown decrease; level 8 fixed
 -Smites and seven fathers cannot be picked up by flyers anymore
 
 	
 Goblins:
 -Halftroll Swords: slight damage buff
+- Gorkil unlocks Poison arrows and Venom sacks upon crowning
+- Only one hero may be crowned
+-Durburz first age leadership no longer slows
 
 Gondor: 
 -beregond xp fix

@@ -8407,11 +8407,11 @@ CONTROLBAR:BolgsLeibgardeKing
 END
 
 CONTROLBAR:ToolTipBolgsLeibgarde
-"Requires: Level 10 \n Durburz is now protected by half-trolls of Misty Mountains. \n He can order them into battle for 20 seconds targeting his chosen enemy. \n Left-click on the target enemy"
+"Requires: Level 10 \n Durburz is now protected by half-trolls of Misty Mountains. \n He can order them into battle for 20 seconds targeting his chosen enemy. \n Left-click on the target enemy \n UNFINISHED AND DOESNT WORK"
 END
 
 CONTROLBAR:ToolTipBolgsLeibgardeKing
-"Requires: Level 10 \n Durburzs is now protected by half-trolls and elite swordsmen of Misty Mountains. \n He can order them into battle for 20 seconds targeting his chosen enemy. \n Left-click on the target enemy"
+"Requires: Level 10 \n Durburzs is now protected by half-trolls and elite swordsmen of Misty Mountains. \n He can order them into battle for 20 seconds targeting his chosen enemy. \n Left-click on the target enemy \n UNFINISHED AND DOESNT WORK"
 END
 
 CONTROLBAR:ShelobRecruitMod
