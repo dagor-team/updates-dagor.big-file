@@ -229,7 +229,7 @@
         </ModelConditionEvent>
 		
 		<ModelConditionEvent Name="ModelConditionNOTUSER_11">
-                <Conditions>-USER_11/Conditions>
+                <Conditions>-USER_11</Conditions>
         </ModelConditionEvent>
 		
 		<ModelConditionEvent Name="ModelConditionUSER_12">
