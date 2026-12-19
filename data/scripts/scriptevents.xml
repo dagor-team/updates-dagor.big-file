@@ -37,7 +37,7 @@
 		
 		<ScriptedEvent Name="DurburzHuntHit" />
         <ScriptedEvent Name="DurburzHuntTarget" /> <!-- Durburz orders his guards to charge a target -->
-		<ScriptedEvent Name="DurburzHuntEnded" /> <!-- Durburz´s guards retreat -->
+		<ScriptedEvent Name="DurburzHuntEnded" /> <!-- Durburz's guards retreat -->
 		
         <ScriptedEvent Name="ChantForUnit" />        <!-- Chant for a special unit! -->
         <ScriptedEvent Name="StopChantForUnit" />    <!-- Stop Chant for a special unit! -->
@@ -912,12 +912,12 @@
         <EventHandler EventName="ModelConditionNOTUSER_8" ScriptFunctionName="OnKingAftermath" DebugSingleStep="false"/>
     </EventList>
 
-     <EventList Name="GandalfGeprüfteFunctions" Inherit="BaseScriptFunctions">
+     <EventList Name="GandalfGeprufteFunctions" Inherit="BaseScriptFunctions">
         <EventHandler EventName="DamageIncoming" ScriptFunctionName="GandalfConsiderUsingDefensePower" DebugSingleStep="false"/>
         <EventHandler EventName="UsingSpecialOne" ScriptFunctionName="GandalfTriggerWizardBlast" DebugSingleStep="false"/>
      </EventList>
 
-     <EventList Name="GandalfVerführteEdainFunctions" Inherit="BaseScriptFunctions">
+     <EventList Name="GandalfVerfuhrteEdainFunctions" Inherit="BaseScriptFunctions">
         <EventHandler EventName="UsingSpecialOne" ScriptFunctionName="GandalfTriggerWizardBlast" DebugSingleStep="false"/>
         <EventHandler EventName="BeScary" 	  ScriptFunctionName="RadiateTerrorEx" DebugSingleStep="false"/>     
      </EventList>
