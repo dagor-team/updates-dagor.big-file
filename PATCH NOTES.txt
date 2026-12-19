@@ -3,11 +3,13 @@ Patchnotes 4.11.2026:
 
 Angmar:
 -Zaphragor Level 10: CHanged from paralyze to pin. Damage type changed to magic. Slight buff against heroes
+-Thrallmaster armor nerf, but passive heal
 
 Isengard: 
 -Boldug level 10: +30%damage
 -Thuringwethil Bite: Added Lifesteal
 -Wormtongue price: 1k ->1.2k, -25% damage
+-Thargelion cavalry for isengard from the inn recruitable
 
 Arnor:
 -Araphant leaderships dont affect allies anymore
@@ -15,12 +17,16 @@ Arnor:
 
 Dwarves: 
 -King Dain reworked
--Azaghal level 1 damage nerf but cooldown decrease
+-Azaghal level 1 damage nerf but cooldown decrease; level 8 fixed
 -Smites and seven fathers cannot be picked up by flyers anymore
-
+-Gimli new mithril ability
 	
 Goblins:
 -Halftroll Swords: slight damage buff
+- Gorkil unlocks Poison arrows and Venom sacks upon crowning
+- Only one hero may be crowned
+- Durburz first age leadership no longer slows
+- Azog level 1 and 8 fixed
 
 Gondor: 
 -beregond xp fix
@@ -31,12 +37,17 @@ Imladris:
 -Flood of Water wind loremasters: easier to place but dmg nerf and hero debuff removed
 -Library Buildcost +500
 -Archers cost: +300; hp buff
+-Blinding light damage nerf, debuff against archers fixed
 	
 Lothlorien:
 -Inn units fixed
 -wine dressers cost no cp
+-mirkwood pikes stat buff, cost 500->450
+-menegroth scouts animations fixed
+-mablung blademaster attack speed increased by 100%
 
 Mordor:
+-Mollok leap disallowed when blademaster is active
 
 Rohan: 
 -Hurin level 2 and 10 buff

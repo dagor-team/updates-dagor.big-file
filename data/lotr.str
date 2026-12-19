@@ -7575,7 +7575,7 @@ CONTROLBAR:ToolTipSpecialAbilityGildorScout
 END
 
 CONTROLBAR:GildorSkirmish
-"Helping Hand (&E)"
+"Helping Hand (&L)"
 END
 
 CONTROLBAR:ToolTipGildorSkirmish
@@ -7583,7 +7583,7 @@ CONTROLBAR:ToolTipGildorSkirmish
 END
 
 CONTROLBAR:SpecialAbilityGildorGesang
-"Gildor's Singing (&R)"
+"Gildor's Singing (&Z)"
 END
 
 CONTROLBAR:ToolTipSpecialAbilityGildorGesang
@@ -8407,11 +8407,11 @@ CONTROLBAR:BolgsLeibgardeKing
 END
 
 CONTROLBAR:ToolTipBolgsLeibgarde
-"Requires: Level 10 \n Durburz is now protected by half-trolls of Misty Mountains. \n He can order them into battle for 20 seconds targeting his chosen enemy. \n Left-click on the target enemy"
+"Requires: Level 10 \n Durburz is now protected by half-trolls of Misty Mountains. \n He can order them into battle for 20 seconds targeting his chosen enemy. \n Left-click on the target enemy \n UNFINISHED AND DOESNT WORK"
 END
 
 CONTROLBAR:ToolTipBolgsLeibgardeKing
-"Requires: Level 10 \n Durburzs is now protected by half-trolls and elite swordsmen of Misty Mountains. \n He can order them into battle for 20 seconds targeting his chosen enemy. \n Left-click on the target enemy"
+"Requires: Level 10 \n Durburzs is now protected by half-trolls and elite swordsmen of Misty Mountains. \n He can order them into battle for 20 seconds targeting his chosen enemy. \n Left-click on the target enemy \n UNFINISHED AND DOESNT WORK"
 END
 
 CONTROLBAR:ShelobRecruitMod
@@ -45758,6 +45758,11 @@ END
 GUI:Corsair_Discount
 "Corsair Discount: -%d%%"
 END
+
+GUI:Dwarven_Discount
+"Dwarven Discount: -%d%%"
+END
+
 
 APT:YourArmy
 "Your Army"
@@ -91973,7 +91978,7 @@ CONTROLBAR:ToolTipBerenArmorUpgrade
 END
 
 CONTROLBAR:BerenAngrist
-"A%ngrist"
+"Angrist"
 END
 
 CONTROLBAR:ToolTipBerenAngrist
