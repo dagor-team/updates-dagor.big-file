@@ -2,55 +2,36 @@ Patchnotes 4.11.2026:
 
 
 Angmar:
--Zaphragor Level 10: CHanged from paralyze to pin. Damage type changed to magic. Slight buff against heroes
+
 
 Isengard: 
--Boldug level 10: +30%damage
--Thuringwethil Bite: Added Lifesteal
--Wormtongue price: 1k ->1.2k, -25% damage
+
 
 Arnor:
--Araphant leaderships dont affect allies anymore
--Bloodline of Kings cooldown decrease
+
 
 Dwarves: 
--King Dain reworked
--Azaghal level 1 damage nerf but cooldown decrease
--Smites and seven fathers cannot be picked up by flyers anymore
-
+-Azaghal level 8: 50% less damage against Units, but triple damage against monsters and heroes
 	
 Goblins:
--Halftroll Swords: slight damage buff
+
 
 Gondor: 
--beregond xp fix
 
 
 Imladris:
--Council of Elrond expanded
--Flood of Water wind loremasters: easier to place but dmg nerf and hero debuff removed
--Library Buildcost +500
--Archers cost: +300; hp buff
+
 	
 Lothlorien:
--Inn units fixed
--wine dressers cost no cp
+
 
 Mordor:
 
-Rohan: 
--Hurin level 2 and 10 buff
--Fire arrows moved to the armory level 2
--Rohan Captains moved to level 2 barracks
--Rohan captains can only summon cav if stables have been built
--taniquentil captains cannot be picked up anymore
+Rohan:
+-Captain swords +30% hp 
 
 	
 General:
--Valar Summon starts on cooldown
--Valar Cooldown: -30%
--Trolls trample nerf
--huor fix
 
 
 

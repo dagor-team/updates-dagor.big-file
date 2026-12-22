@@ -34,7 +34,11 @@
         <ScriptedEvent Name="BeingEnraged" /> <!-- Be enraged! Revenge!! -->
         <ScriptedEvent Name="BeAfraidOfGateDamaged" /> <!-- Be afraid of the gate being damaged -->
         <ScriptedEvent Name="BeTerrified" /> <!-- Run Away! -->
-        
+		
+		<ScriptedEvent Name="DurburzHuntHit" />
+        <ScriptedEvent Name="DurburzHuntTarget" /> <!-- Durburz orders his guards to charge a target -->
+		<ScriptedEvent Name="DurburzHuntEnded" /> <!-- Durburz´s guards retreat -->
+		
         <ScriptedEvent Name="ChantForUnit" />        <!-- Chant for a special unit! -->
         <ScriptedEvent Name="StopChantForUnit" />    <!-- Stop Chant for a special unit! -->
         <ScriptedEvent Name="BeginChanting" />        <!-- Begin Chanting! -->
@@ -219,6 +223,47 @@
 		<ModelConditionEvent Name="ModelConditionNOTUSER_10">
                 <Conditions>-USER_10</Conditions>
         </ModelConditionEvent>
+		
+		<ModelConditionEvent Name="ModelConditionUSER_11">
+                <Conditions>+USER_11</Conditions>
+        </ModelConditionEvent>
+		
+		<ModelConditionEvent Name="ModelConditionNOTUSER_11">
+                <Conditions>-USER_11</Conditions>
+        </ModelConditionEvent>
+		
+		<ModelConditionEvent Name="ModelConditionUSER_12">
+                <Conditions>+USER_12</Conditions>
+        </ModelConditionEvent>
+		
+		<ModelConditionEvent Name="ModelConditionNOTUSER_12">
+                <Conditions>-USER_12</Conditions>
+        </ModelConditionEvent>
+		
+		<ModelConditionEvent Name="DurburzHuntVictimReady">
+            <Conditions>+USER_13</Conditions>
+        </ModelConditionEvent>
+		
+        <ModelConditionEvent Name="DurburzHuntGuardIdle">
+            <Conditions>+USER_14 -MOVING -ATTACKING -DYING</Conditions>
+        </ModelConditionEvent>
+		
+        <ModelConditionEvent Name="DurburzHuntVictimDying">
+            <Conditions>+USER_13 +DYING</Conditions>
+        </ModelConditionEvent>
+		
+        <ModelConditionEvent Name="DurburzHuntVictimExpired">
+            <Conditions>-USER_13</Conditions>
+        </ModelConditionEvent>
+		
+        <ModelConditionEvent Name="DurburzHuntGuardReady">
+            <Conditions>+USER_14</Conditions>
+        </ModelConditionEvent>
+		
+        <ModelConditionEvent Name="DurburzHuntGuardExpired">
+            <Conditions>-USER_14</Conditions>
+        </ModelConditionEvent>
+
 
         <ModelConditionEvent Name="ModelConditionWEAPONSET_HERO_MODE">
                 <Conditions>+WEAPONSET_HERO_MODE</Conditions>
@@ -270,6 +315,10 @@
     </Events>
     
     <EventList Name="BaseScriptFunctions">
+        <EventHandler EventName="DurburzHuntVictimReady" ScriptFunctionName="DurburzHuntVictimReady" DebugSingleStep="false"/>
+        <EventHandler EventName="DurburzHuntHit" ScriptFunctionName="BroadcastDurburzHunt" DebugSingleStep="false"/>
+        <EventHandler EventName="DurburzHuntVictimDying" ScriptFunctionName="BroadcastDurburzHuntEnd" DebugSingleStep="false"/>
+        <EventHandler EventName="DurburzHuntVictimExpired" ScriptFunctionName="BroadcastDurburzHuntEnd" DebugSingleStep="false"/>
         <!-- If there are any events that need to apply to all units, put them here. jba -->
     </EventList>
     
@@ -476,7 +525,7 @@
         <EventHandler EventName="OnCreated"            ScriptFunctionName="DragonStrikeDragonCreated" DebugSingleStep="false"/>
     </EventList>
 
-    <EventList Name="ShelobFunctions">
+    <EventList Name="ShelobFunctions" Inherit="BaseScriptFunctions">
         <EventHandler EventName="BeAfraidOfPhial"    ScriptFunctionName="ShelobBecomeAfraidOfPhial" DebugSingleStep="false"/>
         <EventHandler EventName="BeScary"            ScriptFunctionName="RadiateTerrorEx" DebugSingleStep="false"/>
         <EventHandler EventName="BeTerrified"        ScriptFunctionName="BecomeTerrified" DebugSingleStep="false"/>
@@ -487,6 +536,7 @@
 
     <EventList Name="GwaihirFunctions">
        <!--  <EventHandler EventName="ModelConditionUSER_8" ScriptFunctionName="OnSchmiedekunstZwillinge" DebugSingleStep="false"/>
+       <!--  <EventHandler EventName="ModelConditionUSER_8" ScriptFunctionName="OnSchmiedekunstZwillinge" DebugSingleStep="false"/> -->
          <EventHandler EventName="BeScary" ScriptFunctionName="RadiateTerrorEx" DebugSingleStep="false"/>
     </EventList>
 
@@ -548,7 +598,7 @@
         <!-- This contains events specific to the GoblinArcherFunctions. Kris -->
         <EventHandler EventName="BeAfraidOfPhial"            ScriptFunctionName="MordorFighterBecomeAfraidOfPhial"            DebugSingleStep="false"/>
         <EventHandler EventName="BeUncontrollablyAfraid"    ScriptFunctionName="MordorFighterBecomeUncontrollablyAfraid"     DebugSingleStep="false"/>
-        <!-- <EventHandler EventName="OnCreated"                ScriptFunctionName="OnWildGoblinArcherCreated" DebugSingleStep="false"/>        
+        <!-- <EventHandler EventName="OnCreated"                ScriptFunctionName="OnWildGoblinArcherCreated" DebugSingleStep="false"/ -->        
     </EventList>
  
  
@@ -556,6 +606,17 @@
         <!-- This contains events specific to the IsengardFighter. Kris -->
         <EventHandler EventName="OnCreated"                ScriptFunctionName="OnIsengardFighterCreated" DebugSingleStep="false"/>
 		<EventHandler EventName="ModelConditionUSER_4"	   ScriptFunctionName="ObjectTriggerEnrageEnemies"       DebugSingleStep="false"/>
+    </EventList>
+	
+	<EventList Name="DurburzBodyguardFunctions" Inherit="IsengardFighterFunctions">
+        <EventHandler EventName="DurburzHuntGuardIdle" ScriptFunctionName="DurburzBodyguardResume" DebugSingleStep="false"/>
+        <EventHandler EventName="DurburzHuntGuardReady" ScriptFunctionName="DurburzBodyguardReady" DebugSingleStep="false"/>
+        <EventHandler EventName="DurburzHuntTarget" ScriptFunctionName="DurburzBodyguardAttack" DebugSingleStep="false"/>
+        <EventHandler EventName="DurburzHuntEnded" ScriptFunctionName="DurburzBodyguardStop" DebugSingleStep="false"/>
+        <EventHandler EventName="DurburzHuntGuardExpired" ScriptFunctionName="DurburzBodyguardRelease" DebugSingleStep="false"/>
+		<EventHandler EventName="BeingEnraged"    ScriptFunctionName="BecomeEnraged"    DebugSingleStep="false"/>
+		<EventHandler EventName="OnQuenched"    ScriptFunctionName="StopEnraged"    DebugSingleStep="false"/>
+        <EventHandler EventName="OnDestroyed" ScriptFunctionName="DurburzBodyguardDestroyed" DebugSingleStep="false"/>
     </EventList>
 
     <EventList Name="WargRiderFunctions" Inherit="MordorFighterFunctions">
@@ -1151,7 +1212,7 @@
       <EventHandler EventName="ReallyDamagedLastStand" ScriptFunctionName="GoIntoRampage" DebugSingleStep="false"/>
     </EventList>
 
-    <EventList Name="AngmarRogashFunctions">
+    <EventList Name="AngmarRogashFunctions" Inherit="BaseScriptFunctions">
         <EventHandler EventName="BeScary" ScriptFunctionName="RadiateTerrorEx" DebugSingleStep="false"/>
     </EventList>
 

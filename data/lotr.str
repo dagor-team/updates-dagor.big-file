@@ -7575,7 +7575,7 @@ CONTROLBAR:ToolTipSpecialAbilityGildorScout
 END
 
 CONTROLBAR:GildorSkirmish
-"Helping Hand (&E)"
+"Helping Hand (&L)"
 END
 
 CONTROLBAR:ToolTipGildorSkirmish
@@ -7583,7 +7583,7 @@ CONTROLBAR:ToolTipGildorSkirmish
 END
 
 CONTROLBAR:SpecialAbilityGildorGesang
-"Gildor's Singing (&R)"
+"Gildor's Singing (&Z)"
 END
 
 CONTROLBAR:ToolTipSpecialAbilityGildorGesang
@@ -8407,11 +8407,11 @@ CONTROLBAR:BolgsLeibgardeKing
 END
 
 CONTROLBAR:ToolTipBolgsLeibgarde
-"Requires: Level 10 \n Durburzs Uruks him not depart from the page \n Durburz is now surrounded and protected by Uruks from the Misty Mountains \n Passive ability"
+"Requires: Level 10 \n Durburz is now protected by half-trolls of Misty Mountains. \n He can order them into battle for 20 seconds targeting his chosen enemy. \n Left-click on the target enemy \n UNFINISHED AND DOESNT WORK"
 END
 
 CONTROLBAR:ToolTipBolgsLeibgardeKing
-"Requires: Level 10 \n Durburzs bodyguard he does not leave the page \n The ruler of the Misty Mountains is now surrounded by Uruks and his personal Orkgarde and protected \n Passive ability"
+"Requires: Level 10 \n Durburzs is now protected by half-trolls and elite swordsmen of Misty Mountains. \n He can order them into battle for 20 seconds targeting his chosen enemy. \n Left-click on the target enemy \n UNFINISHED AND DOESNT WORK"
 END
 
 CONTROLBAR:ShelobRecruitMod
@@ -45759,6 +45759,11 @@ GUI:Corsair_Discount
 "Corsair Discount: -%d%%"
 END
 
+GUI:Dwarven_Discount
+"Dwarven Discount: -%d%%"
+END
+
+
 APT:YourArmy
 "Your Army"
 END
@@ -65977,6 +65982,10 @@ END
 
 CONTROLBAR:PurchaseHerrscherNebelbergeDurbutz
 "Crown Durburz"
+END
+
+TOOLTIP:LackHerrscherNebelbergeDurbutz
+"Requires: Durburz crowned king"
 END
 
 TOOLTIP:LackHerrscherNebelbergeBolg_Neu
@@ -91977,7 +91986,7 @@ CONTROLBAR:ToolTipBerenArmorUpgrade
 END
 
 CONTROLBAR:BerenAngrist
-"A%ngrist"
+"Angrist"
 END
 
 CONTROLBAR:ToolTipBerenAngrist
