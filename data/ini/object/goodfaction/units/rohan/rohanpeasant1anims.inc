@@ -74,6 +74,52 @@
             End
         End
 
+        ; Pitchforks use the existing peasant rig and its SWORD pivot.
+        AnimationState = MOVING FIRING_OR_PREATTACK_A USER_4
+            Animation = ForkThrust
+                AnimationName = RUFORK_THR
+                AnimationMode = ONCE
+                UseWeaponTiming = Yes
+            End
+            Flags = RESTART_ANIM_WHEN_COMPLETE
+        End
+
+        AnimationState = FIRING_OR_PREATTACK_A USER_4
+            Animation = ForkThrust
+                AnimationName = RUFORK_THR
+                AnimationMode = ONCE
+                UseWeaponTiming = Yes
+            End
+            Flags = RESTART_ANIM_WHEN_COMPLETE
+        End
+
+        AnimationState = MOVING BACKING_UP USER_4
+            ShareAnimation = Yes
+            Animation = ForkBack
+                AnimationName = RUFORK_BACK
+                AnimationMode = LOOP
+            End
+            Flags = RANDOMSTART
+        End
+
+        AnimationState = MOVING WANDER USER_4
+            ShareAnimation = Yes
+            Animation = ForkRun
+                AnimationName = RUFORK_RUN
+                AnimationMode = LOOP
+            End
+            Flags = RANDOMSTART
+        End
+
+        AnimationState = MOVING USER_4
+            ShareAnimation = Yes
+            Animation = ForkRun
+                AnimationName = RUFORK_RUN
+                AnimationMode = LOOP
+            End
+            Flags = RANDOMSTART
+        End
+
         AnimationState        = MOVING FIRING_OR_PREATTACK_A
             ShareAnimation        = Yes
             Animation           = RunAndFire
@@ -208,6 +254,14 @@
                 End
                 Flags                    = RANDOMSTART RESTART_ANIM_WHEN_COMPLETE
             End
+
+        AnimationState = USER_4
+            Animation = ForkIdle
+                AnimationName = RUFORK_IDLE
+                AnimationMode = LOOP
+            End
+            Flags = RANDOMSTART
+        End
 
             AnimationState                = EMOTION_ALERT
                 StateName                = STATE_Alert
