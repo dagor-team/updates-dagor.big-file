@@ -1,0 +1,155 @@
+DAGOR DAGORATH REMASTERED 32.0
+Major game engine update
+==============================================================================
+
+PLAYER PATCH NOTES
+
+Dagor now uses the Rise of the Witch-king 2.02 v9.9.4 engine with Dagor's
+original additive armor calculation. This update brings smoother large battles,
+more display and control options, and fixes for multiplayer and replays.
+
+Performance and game speed
+--------------------------
+- The renderer can use a second CPU core to draw frames. This helps maintain
+  smoother movement during large battles, including online matches.
+- The engine supports up to 240 FPS on compatible systems. Players can also
+  select 30 FPS (Classic) or 60 FPS. Actual performance depends on hardware.
+- Placing farms has less impact on frame rate.
+- Camera scrolling stays smoother when the frame rate drops.
+- Higher FPS does not increase the intended simulation rate. Matches may feel
+  faster when heavy battles cause fewer slowdowns. This package leaves Dagor's
+  unit statistics, income values and resource production intervals unchanged.
+
+Multiplayer and match setup
+---------------------------
+- Toggle Off-host Delay Fix during a match. The setting takes effect immediately.
+- Large groups respond more smoothly to orders.
+- Fixed a multiplayer mismatch involving different frame rate settings.
+- The pause menu and post-match panels respond faster in online games.
+- Hosts can allow allied players to share army control.
+- Random Teams groups allies together while respecting chosen starting spots.
+- Search for maps by name in the lobby.
+- Restored the Rules panel in Dagor's skirmish and multiplayer setup. Hosts can
+  configure command points, starting resources, custom heroes and Silmaril heroes.
+
+Settings and controls
+---------------------
+- The updated settings menu includes fullscreen, borderless fullscreen and
+  windowed modes. Cursor clipping helps keep the pointer on the game monitor.
+- Show FPS Counter controls the local frame rate and Dagor version display.
+  Each player can choose whether to show it.
+- Customize command hotkeys by faction and unit. Conflicting assignments are
+  highlighted, and personal bindings survive language file updates.
+- Press J to select all buildings. If another command already uses J, assign
+  a free key to Select All Buildings in the controls menu.
+- Optional minimap team colors show allies in blue and enemies in red.
+- Toggle automatic abilities across multiple selected groups at once.
+- Double-tap a control group number to center the camera on that group.
+- Enable Write Engine Log to collect information for troubleshooting.
+
+Graphics and animation
+----------------------
+- DXVK provides Vulkan rendering on compatible hardware. If DXVK cannot start,
+  the engine can fall back to Windows Direct3D 9 with 30 or 60 FPS options.
+- Unit and building animations look smoother at higher frame rates.
+- Construction, production, upgrade and ability cooldown bars update smoothly.
+- Improved shadows, particles, lighting and reflections on extra frames.
+- Arrows, trails, boulders and glowing projectiles stay visible until impact.
+
+Engine limits
+-------------
+Feature                                  Previous        Updated
+Rendering frame rate                     30 FPS          Up to 240 FPS
+Simultaneously tracked projectiles       256             2,048
+Supported factions                       14              127
+
+The faction limit describes engine capacity. The playable roster stays the same.
+
+Stability and bug fixes
+-----------------------
+- Addressed rare crashes during the destruction of units and buildings.
+- Fixed a crash when a fading shadow outlived its unit.
+- Fixed a tooltip crash when selected units had different upgrade prices.
+- Addressed startup black screens linked to certain recording overlays.
+- Corrected online clicks while moving the camera at 30 FPS.
+- Fixed cases where upgrade discounts applied twice.
+- Fixed drifting selection circles on dying units.
+- Corrected flickering fog, misplaced shadows and terrain rendering issues.
+- Fixed lost mouse input after switching display modes.
+
+Replays
+-------
+- Addressed replay desynchronization at 240 FPS and crashes after losing sync.
+- Fast-forward now runs at a steady 8x speed with smoother camera movement.
+- Online replays use the correct multiplayer rank cap.
+- Fixed dark, unselectable buildings during playback.
+
+Dagor integration
+-----------------
+- Retained Dagor's additive armor stacking so compatible armor bonuses add
+  together under Dagor's existing cap.
+- Integrated the revised setup screens with Dagor's rules and English interface.
+- Added Dagor Dagorath Remastered 32.0 branding to the FPS overlay.
+
+Recommended starting settings
+-----------------------------
+Frame rate                        60 FPS
+Off-host Delay Fix                Enabled
+Show FPS Counter                  Optional
+Display mode                      Borderless fullscreen
+Separate legacy Delay Fix add-on  Disabled
+
+Use the same Dagor release and engine package across all players in a match.
+
+==============================================================================
+DEVELOPER NOTES AND RELEASE CHECKS
+
+Additional capabilities for future mod development
+--------------------------------------------------
+- Adjust resource production and unit production independently.
+- Filter which units and buildings a healing effect can affect.
+- Charge resources for special abilities.
+- Change a unit's portrait or icon without a hero transformation.
+- Support negative experience and loss of ranks.
+- Restrict resurrection to eligible units.
+- Customize weather effects and lighting.
+- Define up to 127 factions.
+
+These capabilities are available to mod authors. Enabling them for specific
+Dagor units or powers requires the corresponding game data.
+
+Package and verification
+------------------------
+Archive      Dagor-Dagorath-Remastered-32.0-AIO-ROTWK.zip
+Engine       RotWK 2.02 v9.9.4 with Dagor's additive armor calculation
+Renderer     bfme_fps_engine.dll 0.9.29
+Graphics     DXVK 2.6.2, 32-bit Direct3D 9 library
+
+All eight original game files matched the installed Dagor copy. The package
+leaves game.dat and __dagor_data.big in place. The two original license files
+are now included at the top level of the ZIP alongside the matching DLLs.
+
+  bfme_fps_engine_LICENSE.txt    MIT license, Ohad Baehr
+  DXVK_LICENSE.txt               zlib/libpng license, DXVK contributors
+
+Before public release
+---------------------
+- Check the English frame rate selector in Options on a DXVK-capable PC.
+  The language archive contains both "300+ FPS" and "240 FPS". The upstream
+  documented maximum is 240 FPS. Confirm which label players actually see.
+- The fixes above include changes documented by the 2.02 team. Individual fixes
+  have not all been independently reproduced in Dagor. An online match has been
+  reported working. Long multiplayer sessions and armor stacking still warrant
+  targeted testing before release.
+
+Sources and credits
+-------------------
+RotWK 2.02 team, engine changelog through v9.9.4
+https://bfmeladder.com/news/patch-2-02-v9-9-4-released
+
+Dagor engine integration, original package at commit 44959e07
+https://github.com/dagor-team/updates-dagor.big-file/commit/44959e07
+
+Matching DLL documentation and license files from the earlier engine package
+Dagor-Engine-9.9.4-Additive-Armor-Test.zip at commit 716c8a2d
+https://github.com/dagor-team/updates-dagor.big-file/commit/716c8a2d

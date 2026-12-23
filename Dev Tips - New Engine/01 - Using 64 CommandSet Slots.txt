@@ -1,0 +1,170 @@
+DAGOR DAGORATH REMASTERED 32.0  |  ENGINE TIP 01
+Using 64 slots in a single CommandSet
+==============================================================================
+
+The Remastered executable already accepts slots 1 through 64. To add a 34th
+button, edit the CommandSet and its menu navigation. No engine rebuild is
+needed. The control bar can display up to 33 slots per page. Individual layouts
+can fit fewer, so keep each radial menu small enough to use comfortably.
+
+This guide covers the engine in Dagor-Dagorath-Remastered-32.0-AIO-ROTWK.zip.
+The limits were checked in the executable. Gameplay testing is still pending.
+
+
+1. What changed
+------------------------------------------------------------------------------
+                                          Original RotWK    Remastered 32.0
+Numbered slots per CommandSet                    33                64
+Storage for a map.ini CommandSet override        33                64
+Slots scanned by the AI unit-production check    33                64
+Control bar display ceiling per page             33                33
+
+In the Dagor data reviewed, 40 CommandSet definitions use slot 33. There are
+30 in data\ini\commandset.ini and 10 in data\ini\includes\Commandset.inc.
+Some of these are fortress level variants. Reaching slot 33 does not mean
+every earlier slot is occupied.
+
+Compatibility matters. An older 33-slot parser can reject field 34 while
+loading the INI, even if the player never opens that menu. All players should
+use the same engine and Dagor data build before joining a multiplayer test.
+
+
+2. How paging works
+------------------------------------------------------------------------------
+CommandSet slot numbers start at 1. CommandRangeStart starts at 0.
+
+    CommandRangeStart = first slot number minus 1
+    CommandRangeCount = number of slots on this page, including Back
+
+    Slots shown       Start       Count
+    32 through 33       31           2
+    32 through 37       31           6
+    34 through 40       33           7
+    59 through 64       58           6
+
+Use PUSH_VISIBLE_COMMAND_RANGE to open a page. Command_RadialBack uses
+POP_VISIBLE_COMMAND_RANGE to return to the previous page. Menu buttons and
+Back each consume a slot. Reserve space for them when planning the layout.
+
+Keep InitialVisible and each page count at or below 33. Start plus count must
+stay at or below 64. Only include slots that belong to the intended page.
+Appended commands need a reachable menu entry for the player to see them.
+
+
+3. Worked example - Belegost Fortress
+------------------------------------------------------------------------------
+Goal: add four summons to the existing Aule page and keep the main menu intact.
+
+The main menu has InitialVisible = 4. Slot 1 opens the summons page. The
+current page starts at index 31 and shows Aule in slot 32 and Back in slot 33.
+
+IMPORTANT: The base fortress and levels 2, 3, 4 and 5 share the same navigation
+button. Changing that button affects all five menus. For a one-level test,
+give that level its own copy of the navigation button with a unique name and
+point its slot 1 to the copy. For a change across all levels, keep the page
+layout consistent in all five sets.
+
+Step 1 - Plan the end of the CommandSet
+
+    File    data\ini\includes\Commandset.inc
+    Sets    BelegostFortressCommandSet and its Level2 through Level5 variants
+    Lines   52, 92, 132, 172 and 212 in the reviewed version
+
+Keep slots 1 through 31 as they are. The following example replaces the last
+two entries with six. Command_NewAbility1 through Command_NewAbility4 are
+placeholders. Substitute real, defined CommandButtons supported by the fortress
+before loading the game.
+
+    32 = Command_SummonValinorAule
+    33 = Command_NewAbility1
+    34 = Command_NewAbility2
+    35 = Command_NewAbility3
+    36 = Command_NewAbility4
+    37 = Command_RadialBack
+
+Step 2 - Expand the summons page
+
+    File    data\ini\includes\commandbutton.inc
+    Button  Command_SelectPowerfulSummonDwarves, line 56
+
+Keep the existing labels, icon, radial settings and other fields. Change only
+CommandRangeCount from 2 to 6 on the appropriate navigation button.
+
+    Command             = PUSH_VISIBLE_COMMAND_RANGE
+    CommandRangeStart   = 31
+    CommandRangeCount   = 6
+
+Step 3 - Check navigation
+
+    File    data\ini\commandbutton.ini
+    Button  Command_RadialBack, line 53856
+
+Reuse this existing button. It should take the player from slot 37 back to the
+four main choices. No change to the shared Back button is needed.
+
+
+4. Options for a larger menu
+------------------------------------------------------------------------------
+A. Use 64 slots with pages (recommended).
+   This uses the shipped engine and keeps related commands in one set.
+   It requires menu planning and a compatible engine for every player.
+
+B. Raise the total beyond 64.
+   The upstream pySAGE patch supports a configurable limit up to 127. This
+   would require a separate engine build and compatibility testing with
+   Dagor's armor changes, AI, map overrides, saves, replays and multiplayer.
+   The current ZIP has a 64-slot limit. Raising it would still require pages.
+
+C. Display more than 33 buttons at once.
+   This is a separate engine and APT interface project. It would require
+   expanding the control bar and testing positioning, clicks, hotkeys and
+   readability across resolutions. Increasing InitialVisible alone cannot do it.
+
+D. Switch between multiple CommandSets.
+   Useful for distinct upgrade states or older engines limited to 33 slots.
+   Each set stays within its own limit. Switching adds state to maintain and
+   needs testing when selecting multiple objects at different upgrade levels.
+
+Example allocation for a new fortress, including navigation slots in each group
+
+     1-6     Main menu
+     7-16    Unit recruitment
+    17-36    Hero recruitment and revival
+    37-46    Fortress upgrades
+    47-56    First Age abilities
+    57-64    Special summons
+
+
+5. Suggested test before release
+------------------------------------------------------------------------------
+[ ] Start with one fortress in a private test build. Confirm the match loads.
+[ ] Open the new page, use a real command above slot 33 and return with Back.
+[ ] Verify costs, cooldowns, targeting and tooltips. Check the old menus too.
+[ ] Upgrade through all five fortress levels and reopen the summons page.
+[ ] For a boundary test, put a working command in slot 64 and open its page.
+[ ] If using recruitment above slot 33, test human and AI production separately.
+[ ] Check a map.ini override if the mod uses one, then save and reload a match.
+[ ] Run a multiplayer match on identical builds and check replay playback.
+
+
+6. Verification and references
+------------------------------------------------------------------------------
+The packaged lotrbfme2ep1.exe contains sequential parser entries 1 through 64,
+space for 64 slots in definitions and overrides, and a 64-slot AI production
+scan. These checks establish capacity. They do not prove every command type
+works above slot 33 in a running match.
+
+SHA-256 of the reviewed lotrbfme2ep1.exe inside the Remastered ZIP
+fb48daae5d77002f133bb975bf096a19b31e3509d2871d281efbe5ea457388df
+
+Dagor source snapshot for the examples
+https://github.com/dagor-team/updates-dagor.big-file/tree/44959e07
+
+pySAGE implementation and supported limits
+https://github.com/ClementJ18/pySAGE/blob/master/sage_patch/patches/commandbar/commandset.py
+
+Control bar paging, indexing and display limits
+https://github.com/ClementJ18/pySAGE/blob/master/sage_patch/docs/push-visible-command-range.md
+
+Background on the original engine limit
+https://github.com/ClementJ18/pySAGE/blob/master/sage_patch/docs/commandset-button-limit.md

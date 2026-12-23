@@ -1,0 +1,179 @@
+Mordor leaderships debuffs etc
+
+Third age heroes
+
+-Castamir 
+
+-lvl 7 Firer grog - buff and deebuff
+
+-Necromancer
+
+-lvl 4 Power of the damned - buff
+-lvl 10 Ruler of firer - buff and deebuff
+
+Gorthauer
+
+-lvl 1 Sorcery palantier - leadership
+-lvl 2,4,6,8,10 - blade master
+
+Gorthauer werwulf form
+
+ goble - blade master
+
+Anatar
+
+-lvl 2 Rings of power - leadership
+-lvl 9 Power of the damned - buff
+
+Nazgul, Khamul, Wich king, Black riders
+
+-lvl 1 Dread visage - debuff
+
+Dark marshal
+
+-lvl 1 the Presance of the dark marshal - debuff
+-lvl 10 - debuff
+
+Dark marshal (ring anatar)
+
+-lvl 7 - blademaster
+
+Shadow prince
+
+-lvl 1 face of the shadow prince - debuff
+-lvl 10 - damage reflect pasive?
+
+Shadow prince (ring anathar)
+
+-lvl 1 shadow prince aura - debuff
+-lvl 3 - blade master
+
+Khamul (insignia)
+
+-lvl 2 khamul's presance - debuff
+
+Wich king 
+
+-lvl 4 ring hunter - leadership
+
+Wich king (insignia)
+
+-lvl 4 lord of minas morgul - leadership
+-lvl 10 the houer of the wich king - wepon buff
+
+Mouth of sauron =(
+
+-lvl 2 words of delusion - debuff
+-lvl 4 words of doubt - debuff
+-lvl 8 words of misery - debuff
+
+Molok
+
+-lvl 1 king of the trols - leadership
+-lvl 3 furry of the troll king - blademaster
+
+Gothmog
+
+-lvl 1,4,7 gothmog's warg - leadership
+-lvl 5 send back the prisoners - leadership
+-lvl 10 attack order - buff
+
+Gothmogs captains
+
+-Argdush
+
+- no retret - buff and debuff
+
+-Murgas 
+
+- sige capitan - buff
+
+Suladan
+
+-lvl 1 legend of the snake prince - leadership
+-lvl 3 horn of the east - buff
+-lvl 7 sulanda's stand - buff
+
+Salem
+
+-lvl 5 toxic blade - debuff
+-lvl 10 assasin of the snake loard - wepon buff
+
+UNITS..:
+
+Orc oversierers
+
+-inspection - unit buff
+
+Drummer trol
+
+-lvl 1 leadership
+
+Black uruk archers
+
+-lvl 1 black uruk arow - debuff
+
+Easteling kataphraks
+
+-lvl 3 curved sabers - blade master
+-lvl 7 sandstorm charge - buff and debuff
+
+Black easteling guard
+
+-lvl 1 death sentence - debuff
+-lvl 1 hammer strike - blade master
+
+Dol gudur spiders 
+
+-lvl 1 spider presance - debuff
+
+Castellan
+
+-lvl 1 dread vitiation - buff
+
+Gorthauer werwulf
+
+ goble - blade master
+
+Ancient mumak (evil men army spell book)
+
+muhad's leadership - leadership
+
+BUILDINGS..:
+
+Tol-in-gaurhoth
+
+-the cursed island of sirion - leadership
+
+Minas morgul 
+
+-palantir vision - buff
+-minas morgul unleashed - buff
+
+
+Baricade 
+
+uruk red arrow - debuff
+
+
+Army of the first ages:
+
+Dothrod (moranon orc spelbook)
+
+- capitan orc of angband - readership
+
+Glaurong
+
+-lvl 8 golden skin - leadership
+
+Balcmeg
+
+-lvl 1 capitan of angband - leadership
+-lvl 3 furry of morgoth - blade master
+-lvl 6 harth of evil - debuff
+
+UNITS..:
+
+Angband tormented elfs 
+
+-lvl 1 unleashed hords - hord bonnus (leadership ?)
