@@ -12,6 +12,8 @@ Arnor:
 
 Dwarves: 
 -Azaghal level 8: 50% less damage against Units, but triple damage against monsters and heroes
+-Thorin: Pin reduced range, Unit leadership no longer affects heroes, Unit Leadership: +75% damage -> 50% damage
+-Balin can no longer teleport into units or buildings, cooldown of teleport increased
 	
 Goblins:
 

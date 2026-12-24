@@ -7423,7 +7423,7 @@ CONTROLBAR:SpecialAbilityStreitmachtderZwergenreiche
 END
 
 CONTROLBAR:ToolTipSpecialAbilityStreitmachtderZwergenreiche
-"Requires: Level 10 \n The Lord of the Iron Hills calls together a force of the Dwarven realms.\n Units from all across the Dwarven Empire are permanently summoned.\n If Dain is mounted on his war boar, he spawns 4 Goat Rider battalions. \n Left-click on the desired destination area"
+"Requires: Level 10 \n The Lord of the Iron Hills calls together a force of the Dwarven realms.\n Units from all across the Dwarven Empire are permanently summoned.\n If Dain is mounted on his war boar, he spawns 2 charriots. \n Left-click on the desired destination area"
 END
 
 CONTROLBAR:DainFinalStand
@@ -29173,7 +29173,7 @@ CONTROLBAR:ThorinKonigderZwerge
 END
 
 CONTROLBAR:TooltipThorinKonigderZwerge
-"The king of the dwarves leads the troops into battle \n All units near Thorin gain +75% attack and obtain resources for defeating enemies. Nearby heroes gain +25% attack and are immune to knock-back.\n Passive ability"
+"The king of the dwarves leads the troops into battle \n All units near Thorin gain +50% attack and obtain resources for defeating enemies. Nearby heroes gain +25% attack and are immune to knock-back.\n Passive ability"
 END
 
 CONTROLBAR:ToolTipDwarvenBalinShakeFoundation
